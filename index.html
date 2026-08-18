@@ -2503,6 +2503,332 @@ body.dark-mode #page-daily .login-status {
 }
 
 /* ============================================================
+   #page-industry / #page-industry-qa / #page-codec 样式（归泽市工信局 - 千禧复古）
+   ============================================================ */
+#page-industry, #page-industry-qa, #page-codec {
+    font-family: "宋体", "SimSun", "Times New Roman", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(45deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(315deg, #c9c6c0 25%, #d4d0c8 25%);
+    background-position: 10px 0, 10px 0, 0 0, 0 0;
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+#page-industry .ind-top-banner {
+    background: linear-gradient(180deg, #0e5a4a 0%, #08402f 100%);
+    color: #ffd700;
+    text-align: center;
+    padding: 8px 0;
+    font-weight: bold;
+    border-bottom: 2px solid #ffd700;
+    text-shadow: 1px 1px 2px #000;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+#page-industry .ind-top-banner span { color: #fff; margin: 0 8px; }
+
+#page-industry .ind-header {
+    background: linear-gradient(180deg, #ffffff 0%, #e8e4dc 100%);
+    border-top: 3px solid #08402f;
+    border-bottom: 3px solid #08402f;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+#page-industry .ind-header h1 {
+    font-family: "华文中宋", "STZhongsong", "SimSun", serif;
+    font-size: 42px;
+    color: #08402f;
+    text-shadow: 2px 2px 0 #ffd700, 4px 4px 6px rgba(0,0,0,0.3);
+    letter-spacing: 8px;
+    font-weight: bold;
+}
+
+#page-industry .ind-subtitle { font-size: 14px; color: #555; margin-top: 8px; letter-spacing: 4px; }
+
+#page-industry .ind-subtitle-en {
+    font-size: 12px;
+    color: #888;
+    margin-top: 4px;
+    font-family: "Times New Roman", serif;
+    font-style: italic;
+}
+
+#page-industry .ind-header-deco { position: absolute; top: 20px; font-size: 24px; }
+#page-industry .ind-header-deco.left { left: 30px; }
+#page-industry .ind-header-deco.right { right: 30px; }
+
+#page-industry .ind-deco-line {
+    height: 6px;
+    background: repeating-linear-gradient(90deg, #08402f 0, #08402f 20px, #ffd700 20px, #ffd700 40px);
+}
+
+#page-industry .ind-navbar {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    border-top: 1px solid #6a8abc;
+    border-bottom: 2px solid #1a3a5c;
+}
+
+#page-industry .ind-navbar ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; }
+
+#page-industry .ind-navbar li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 24px;
+    font-size: 14px;
+    border-right: 1px solid #6a8abc;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#page-industry .ind-navbar li:first-child a { border-left: 1px solid #6a8abc; }
+
+#page-industry .ind-navbar li a:hover,
+#page-industry .ind-navbar li a.ind-active {
+    background: linear-gradient(180deg, #6a8abc 0%, #4a6a9c 100%);
+    color: #ffd700;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-industry .ind-container {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+#page-industry .ind-main { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; }
+#page-industry .ind-col { padding: 15px; }
+#page-industry .ind-col-left { border-right: 1px dashed #b0b0b0; }
+
+#page-industry .ind-section-title {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    color: #fff;
+    padding: 6px 12px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #1a3a5c;
+    box-shadow: inset 0 1px 0 #8a9abc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page-industry .ind-section-title .ind-more { font-size: 11px; font-weight: normal; color: #ffd700; text-decoration: none; }
+#page-industry .ind-section-title .ind-more:hover { text-decoration: underline; }
+
+#page-industry .ind-news-list { list-style: none; }
+
+#page-industry .ind-news-list li {
+    padding: 6px 0;
+    border-bottom: 1px dotted #d0d0d0;
+    font-size: 13px;
+    line-height: 1.8;
+    display: flex;
+    align-items: center;
+}
+
+#page-industry .ind-news-list li::before { content: "▶"; color: #0e5a4a; margin-right: 8px; font-size: 10px; }
+
+#page-industry .ind-news-list li a { color: #1a3a5c; text-decoration: none; flex: 1; }
+
+#page-industry .ind-news-list li a:hover { color: #b8000f; text-decoration: underline; }
+
+#page-industry .ind-news-list li .ind-date { color: #888; font-size: 11px; font-family: "Times New Roman", serif; }
+
+/* 置顶帖子（留言板内的一篇帖子，非独立板块） */
+#page-industry .ind-post {
+    border: 2px solid #0e5a4a;
+    background: #f2fbf8;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#page-industry .ind-post:hover { background: #e0f5ef; }
+
+#page-industry .ind-post .ind-post-title { font-size: 15px; font-weight: bold; color: #08402f; }
+
+#page-industry .ind-post .ind-post-title .ind-pin {
+    display: inline-block;
+    background: #b8000f;
+    color: #ffd700;
+    font-size: 10px;
+    padding: 1px 6px;
+    margin-left: 8px;
+    letter-spacing: 1px;
+    border: 1px solid #8b0000;
+    vertical-align: middle;
+}
+
+#page-industry .ind-post .ind-post-meta { font-size: 11px; color: #888; margin-top: 4px; }
+
+#page-industry .ind-footer {
+    background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
+    color: #c0d0e0;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    border-top: 3px solid #0e5a4a;
+}
+
+#page-industry .ind-footer .ind-footer-links { margin-bottom: 10px; }
+
+#page-industry .ind-footer .ind-footer-links a { color: #ffd700; text-decoration: none; margin: 0 8px; }
+
+#page-industry .ind-footer .ind-footer-links a:hover { text-decoration: underline; }
+
+#page-industry .ind-footer .ind-copyright { color: #8a9abc; line-height: 1.8; }
+
+/* 帖子详情页 */
+#page-industry-qa .qa-container {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    padding: 30px 40px 40px;
+}
+
+#page-industry-qa .qa-back, #page-codec .qa-back {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #08402f;
+    text-decoration: none;
+    font-size: 12px;
+    border: 1px solid #0e5a4a;
+    padding: 4px 12px;
+    background: #fff;
+}
+
+#page-industry-qa .qa-back:hover, #page-codec .qa-back:hover { background: #f2fbf8; }
+
+#page-industry-qa .qa-title {
+    font-family: "华文中宋", serif;
+    font-size: 28px;
+    color: #08402f;
+    letter-spacing: 3px;
+    border-bottom: 3px double #0e5a4a;
+    padding-bottom: 14px;
+    margin-bottom: 8px;
+}
+
+#page-industry-qa .qa-meta { font-size: 12px; color: #888; margin-bottom: 24px; }
+
+#page-industry-qa .qa-item { margin-bottom: 26px; border-bottom: 1px dashed #c0c0c0; padding-bottom: 18px; }
+
+#page-industry-qa .qa-item .q { font-weight: bold; color: #08402f; margin-bottom: 8px; font-size: 14px; }
+#page-industry-qa .qa-item .q::before { content: "问："; color: #b8000f; }
+
+#page-industry-qa .qa-item .a { color: #333; font-size: 13px; line-height: 2; }
+#page-industry-qa .qa-item .a::before { content: "答："; color: #0e5a4a; font-weight: bold; }
+
+#page-industry-qa .qa-tool-link {
+    display: inline-block;
+    margin-top: 8px;
+    background: linear-gradient(180deg, #0e5a4a 0%, #08402f 100%);
+    color: #ffd700;
+    border: 1px solid #06301f;
+    padding: 4px 14px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#page-industry-qa .qa-tool-link:hover { background: linear-gradient(180deg, #1a7a62 0%, #0e5a4a 100%); }
+
+/* 解码工具页 */
+#page-codec .codec-container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    padding: 30px 36px 40px;
+}
+
+#page-codec .codec-title {
+    font-family: "华文中宋", serif;
+    font-size: 24px;
+    color: #08402f;
+    letter-spacing: 3px;
+    border-bottom: 3px double #0e5a4a;
+    padding-bottom: 12px;
+    margin-bottom: 10px;
+}
+
+#page-codec .codec-desc { font-size: 13px; color: #555; line-height: 1.9; margin-bottom: 18px; }
+
+#page-codec .codec-label { font-size: 13px; color: #08402f; font-weight: bold; margin-bottom: 6px; }
+
+#page-codec .codec-input {
+    width: 100%;
+    height: 120px;
+    border: 1px solid #888;
+    background: #fff;
+    padding: 8px 10px;
+    font-family: "SimSun", monospace;
+    font-size: 13px;
+    margin-bottom: 12px;
+    resize: vertical;
+}
+
+#page-codec .codec-btns { display: flex; gap: 10px; align-items: center; margin-bottom: 14px; }
+
+#page-codec .codec-btn {
+    background: linear-gradient(180deg, #0e5a4a 0%, #08402f 100%);
+    color: #ffd700;
+    border: 1px solid #06301f;
+    padding: 6px 22px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+#page-codec .codec-btn:hover { background: linear-gradient(180deg, #1a7a62 0%, #0e5a4a 100%); }
+
+#page-codec .codec-btn2 {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    border-color: #1a3a5c;
+}
+
+#page-codec .codec-tip { font-size: 12px; color: #888; font-style: italic; margin-top: 10px; }
+
+#page-codec .codec-result {
+    border: 1px solid #888;
+    background: #f5f5f0;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    font-size: 13px;
+    display: none;
+}
+
+#page-codec .codec-row { display: flex; margin-bottom: 8px; line-height: 1.8; }
+#page-codec .codec-row:last-child { margin-bottom: 0; }
+#page-codec .codec-row-label { width: 150px; color: #08402f; font-weight: bold; flex-shrink: 0; }
+#page-codec .codec-row-value { color: #222; word-break: break-all; }
+#page-codec .codec-row-value.codec-hex { font-family: "Courier New", monospace; color: #b8000f; }
+
+/* ============================================================
    #page-404 样式（千禧复古404）
    ============================================================ */
 #page-404 {
@@ -4065,7 +4391,7 @@ body.dark-mode #page-daily .login-status {
         <a href="#">归泽市教育局</a>|
         <a href="#library">归泽市图书馆</a>|
         <a href="#museum">归泽市博物馆</a>|
-        <a href="#">中国政府网</a>|
+        <a href="#industry">归泽市工信局</a>|
         <a href="#">归泽政务微博</a>
     </div>
 
@@ -5500,6 +5826,155 @@ body.dark-mode #page-daily .login-status {
 
 </section>
 
+<!-- ========== 归泽市工信局（#industry） ========== -->
+<section class="page" id="page-industry" style="display:none">
+
+<div class="ind-top-banner">
+    <span>★</span> 欢迎访问归泽市工业和信息化局门户网站 <span>★</span> 产业强市 数字赋能 <span>★</span>
+</div>
+
+<div class="ind-header">
+    <div class="ind-header-deco left">⚙</div>
+    <div class="ind-header-deco right">⚙</div>
+    <h1>归泽市工业和信息化局</h1>
+    <div class="ind-subtitle">GUI ZE SHI GONG YE HE XIN XI HUA JU</div>
+    <div class="ind-subtitle-en">Guize Municipal Bureau of Industry and Information Technology</div>
+</div>
+
+<div class="ind-deco-line"></div>
+
+<div class="ind-navbar">
+    <ul>
+        <li><a href="javascript:void(0)" class="ind-active">首页</a></li>
+        <li><a href="javascript:void(0)">政策法规</a></li>
+        <li><a href="javascript:void(0)">工业运行</a></li>
+        <li><a href="javascript:void(0)">信息化推进</a></li>
+        <li><a href="javascript:void(0)">中小企业</a></li>
+        <li><a href="javascript:void(0)">互动交流</a></li>
+    </ul>
+</div>
+
+<div class="ind-container">
+
+    <div class="ind-main">
+        <div class="ind-col ind-col-left">
+            <div class="ind-section-title"><span>◇ 工作动态</span><a href="javascript:void(0)" class="ind-more">更多&gt;&gt;</a></div>
+            <ul class="ind-news-list">
+                <li><a href="javascript:void(0)">我市上半年规模以上工业增加值同比增长8.7%</a><span class="ind-date">2026-08-16</span></li>
+                <li><a href="javascript:void(0)">全市5G基站突破3000座 行政村实现全覆盖</a><span class="ind-date">2026-08-13</span></li>
+                <li><a href="javascript:void(0)">我市组织中小企业参加省智能制造对接活动</a><span class="ind-date">2026-08-10</span></li>
+                <li><a href="javascript:void(0)">归泽市数字化转型三年行动计划正式印发</a><span class="ind-date">2026-08-07</span></li>
+                <li><a href="javascript:void(0)">我市两家企业入选省级"专精特新"中小企业名单</a><span class="ind-date">2026-08-04</span></li>
+                <li><a href="javascript:void(0)">市工信局开展重点用能企业节能监察专项行动</a><span class="ind-date">2026-08-01</span></li>
+            </ul>
+        </div>
+        <div class="ind-col">
+            <div class="ind-section-title"><span>◇ 通知公告</span></div>
+            <ul class="ind-news-list">
+                <li><a href="javascript:void(0)">关于组织申报2026年度市级技改专项资金的通告</a><span class="ind-date">2026-08-15</span></li>
+                <li><a href="javascript:void(0)">关于开展软件和信息技术服务业统计年报工作的通知</a><span class="ind-date">2026-08-12</span></li>
+                <li><a href="javascript:void(0)">归泽市工业设计中心认定管理办法（试行）征求意见</a><span class="ind-date">2026-08-09</span></li>
+            </ul>
+
+            <div class="ind-section-title" style="margin-top:18px;">◇ 市民留言板 · 答网民朋友问</div>
+            <!-- 置顶帖子（留言板内的一篇帖子，非独立板块） -->
+            <div class="ind-post" onclick="window.location.hash='industry-qa'">
+                <div class="ind-post-title">一期答网民朋友问<span class="ind-pin">置顶</span></div>
+                <div class="ind-post-meta">归泽市工业和信息化局信息中心 · 2026年8月10日发布 · 回复 8 条</div>
+            </div>
+            <ul class="ind-news-list">
+                <li><a href="javascript:void(0)">咨询：如何办理无线电频率使用许可？</a><span class="ind-date">08-08</span></li>
+                <li><a href="javascript:void(0)">咨询：小微企业申报创新型中小企业流程</a><span class="ind-date">08-05</span></li>
+                <li><a href="javascript:void(0)">建议：希望政务网站增加移动端适配</a><span class="ind-date">08-02</span></li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<div class="ind-footer">
+    <div class="ind-footer-links">
+        <a href="#home">返回市政府</a>|
+        <a href="javascript:void(0)">局长信箱</a>|
+        <a href="javascript:void(0)">网站地图</a>|
+        <a href="javascript:void(0)">联系我们</a>
+    </div>
+    <div class="ind-copyright">
+        归泽市工业和信息化局 · 地址：归泽市兴工路12号 · 电话：0532-87654333<br>
+        网站备案号：鲁ICP备0000007号 · 归泽工信 版权所有
+    </div>
+</div>
+
+</section>
+
+<!-- ========== 工信局帖子详情：一期答网民朋友问（#industry-qa） ========== -->
+<section class="page" id="page-industry-qa" style="display:none">
+    <div class="qa-container">
+        <a href="#industry" class="qa-back">← 返回归泽市工信局</a>
+        <div class="qa-title">一期答网民朋友问</div>
+        <div class="qa-meta">发布单位：归泽市工业和信息化局信息中心 · 发布时间：2026年8月10日 · 浏览：1342 次</div>
+
+        <div class="qa-item">
+            <div class="q">我家电脑一开机就黑屏，是不是坏了？</div>
+            <div class="a">请先检查电源线是否插紧、显示器与主机之间的连接线是否松动，再尝试重启电脑。若仍黑屏，建议联系专业维修点检测，切勿自行拆机，以免损坏部件。</div>
+        </div>
+        <div class="qa-item">
+            <div class="q">为什么我发出去的邮件，别人收到后全是乱码？</div>
+            <div class="a">多为邮件客户端编码设置不一致所致。建议在发送邮件时将编码设为"UTF-8"，或直接使用网页版邮箱发送，即可避免此类问题。</div>
+        </div>
+        <div class="qa-item">
+            <div class="q">我家路由器上的指示灯一直闪，是不是被人蹭网了？</div>
+            <div class="a">指示灯闪烁属正常工作现象。若怀疑被蹭网，可登录路由器管理后台查看已连接设备列表，并尽快将无线密码修改为更复杂的组合。</div>
+        </div>
+        <div class="qa-item">
+            <div class="q">请问网页中出现大量汉字乱码该怎么办？</div>
+            <div class="a">可能是汉字解码过程中使用了错误的编码，导致中文字符无法正常显示。下方是一个简单的解码工具，推荐给市民朋友使用：将乱码文本粘贴进去，即可还原为正常汉字。</div>
+            <a href="#codec" class="qa-tool-link">▶ 打开 GBK → UTF-8 解码工具</a>
+        </div>
+        <div class="qa-item">
+            <div class="q">我的电子邮箱密码总是提示错误，是怎么回事？</div>
+            <div class="a">请检查是否误开了大写锁定键，或输入法是否处于全角状态导致字符异常。若仍无法登录，可通过绑定的手机号验证码重置密码。</div>
+        </div>
+        <div class="qa-item">
+            <div class="q">我家宽带经常断线，是不是运营商的问题？</div>
+            <div class="a">建议先检查光猫与路由器的连接线是否松动，重启设备后再观察一段时间。若仍频繁断线，可拨打运营商报修电话，工作人员会上门检测线路。</div>
+        </div>
+        <div class="qa-item">
+            <div class="q">申请企业技术改造补贴需要准备哪些材料？</div>
+            <div class="a">需提交企业营业执照、项目备案文件、设备购置合同及发票复印件等材料，具体清单可到市政务服务中心工信窗口咨询，或拨打咨询电话 0532-87654333。</div>
+        </div>
+        <div class="qa-item">
+            <div class="q">我听说我市要建设5G基站，辐射会伤人吗？</div>
+            <div class="a">我国通信基站的电磁辐射均严格符合国家标准，远低于安全限值，请广大市民放心。5G 基站将显著提升我市网络质量，助力数字经济高质量发展。</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 汉字乱码修复工具（#codec） ========== -->
+<section class="page" id="page-codec" style="display:none">
+    <div class="codec-container">
+        <a href="#industry-qa" class="qa-back">← 返回答网民朋友问</a>
+        <div class="codec-title">汉字乱码修复工具</div>
+        <div class="codec-desc">
+            本工具由归泽市工业和信息化局信息中心提供。<br>
+            网页中的汉字乱码，多因采用 UTF-8 编码的文本被错误地按 GBK（简体中文）解码所致——例如"荷花"会被错误显示为"鑽疯姳"。将乱码文本粘贴到下方输入框，点击"转 换"，即可还原为正常汉字。
+        </div>
+        <div class="codec-label">输入（乱码文本）：</div>
+        <textarea class="codec-input" id="codecInput" placeholder="请粘贴乱码文本，例如：鑽疯姳"></textarea>
+        <div class="codec-btns">
+            <button class="codec-btn" id="codecConvertBtn">转 换</button>
+            <button class="codec-btn codec-btn2" id="codecExampleBtn">填入示例</button>
+            <button class="codec-btn codec-btn2" id="codecClearBtn">清 空</button>
+        </div>
+        <div class="codec-label">转换结果：</div>
+        <div class="codec-result" id="codecResult">
+            <div class="codec-row"><span class="codec-row-label">还原中文</span><span class="codec-row-value" id="codecText"></span></div>
+            <div class="codec-row"><span class="codec-row-label">原始字节（UTF-8）</span><span class="codec-row-value codec-hex" id="codecUtf8Hex"></span></div>
+        </div>
+        <div class="codec-tip" id="codecTip">提示：将乱码文本粘贴到上方输入框后点击"转 换"。</div>
+    </div>
+</section>
+
 <script>
 /* ============================================================
    index.html 的 JS（归泽市政府首页）
@@ -6126,6 +6601,9 @@ function showPage(hash) {
     else if (route === 'library') target = '#page-library';
     else if (route === 'library-book') target = '#page-library-book';
     else if (route === 'police') target = '#page-police';
+    else if (route === 'industry') target = '#page-industry';
+    else if (route === 'industry-qa') target = '#page-industry-qa';
+    else if (route === 'codec') target = '#page-codec';
     else if (route === 'tv-search') { target = '#page-tv-search'; renderTvSearchResults(q); }
     else if (route === 'tv-article') { target = '#page-tv-article'; renderTvArticle(q); }
     else target = '#page-home';
@@ -7049,6 +7527,105 @@ function checkDailyHedgehogUnlock() {
 }
 window.addEventListener('hashchange', checkDailyHedgehogUnlock);
 checkDailyHedgehogUnlock();
+
+/* ============================================================
+   归泽市工信局 · 汉字乱码修复工具
+   解决：UTF-8 编码的字节被错误地按 GBK/GB2312（简体中文）解码
+   产生的乱码（如"荷花"→"鑽疯姳"）
+   原理：动态构建反向 GBK 码表，把乱码按 GBK 编码回原始字节，
+   再按 UTF-8 解码得到正常汉字
+   ============================================================ */
+(function() {
+    var input = document.getElementById('codecInput');
+    var resultBox = document.getElementById('codecResult');
+    var textOut = document.getElementById('codecText');
+    var utf8Out = document.getElementById('codecUtf8Hex');
+    var tip = document.getElementById('codecTip');
+    if (!input || !resultBox) return;
+
+    var gbkRmap = null;
+
+    // 动态构建反向 GBK 码表：字符 → 其 GBK 编码字节
+    // （浏览器 TextEncoder 不支持 GBK，故遍历全部 GBK 双字节区间生成映射）
+    function buildGbkReverseMap() {
+        var map = {};
+        var dec = new TextDecoder('gbk');
+        var b1, b2, ch;
+        for (b1 = 0x81; b1 <= 0xFE; b1++) {
+            for (b2 = 0x40; b2 <= 0xFE; b2++) {
+                if (b2 === 0x7F) continue;
+                ch = dec.decode(Uint8Array.from([b1, b2]));
+                if (ch.length === 1 && ch !== '\uFFFD' && !map[ch]) map[ch] = [b1, b2];
+            }
+        }
+        for (var i = 0; i < 0x80; i++) map[String.fromCharCode(i)] = [i];
+        map['\u20AC'] = [0x80]; // GBK 单字节 0x80 = 欧元符号
+        return map;
+    }
+
+    function bytesToHex(bytes) {
+        var s = '';
+        for (var i = 0; i < bytes.length; i++) {
+            var h = bytes[i].toString(16).toUpperCase();
+            if (h.length < 2) h = '0' + h;
+            s += h;
+        }
+        return s;
+    }
+
+    function convert() {
+        var val = input.value.trim();
+        if (!val) {
+            if (tip) tip.textContent = '提示：请先将乱码文本粘贴到上方输入框。';
+            return;
+        }
+        if (!gbkRmap) gbkRmap = buildGbkReverseMap();
+        var bytes = [];
+        for (var i = 0; i < val.length; i++) {
+            var ch = val.charAt(i);
+            var code = val.charCodeAt(i);
+            if (code < 0x80) { bytes.push(code); continue; } // ASCII 单字节直接保留
+            var b = gbkRmap[ch];
+            if (!b) {
+                if (tip) tip.textContent = '提示：乱码中包含无法还原的字符（可能为替换符"�"），该处字节在误读时已丢失，无法完整修复。';
+                return;
+            }
+            bytes.push(b[0], b[1]);
+        }
+        var restored;
+        try {
+            restored = new TextDecoder('utf-8').decode(Uint8Array.from(bytes));
+        } catch (e) {
+            restored = '';
+        }
+        if (!restored || restored.indexOf('\uFFFD') >= 0) {
+            if (tip) tip.textContent = '提示：还原失败，请确认粘贴的是 UTF-8 文本被 GBK 误读后产生的乱码。';
+            return;
+        }
+        textOut.textContent = restored;
+        utf8Out.textContent = bytesToHex(bytes);
+        resultBox.style.display = 'block';
+        if (tip) tip.textContent = '转换完成：已将乱码还原为正常汉字，右侧为原始 UTF-8 字节。';
+    }
+
+    var convertBtn = document.getElementById('codecConvertBtn');
+    if (convertBtn) convertBtn.addEventListener('click', convert);
+
+    var exampleBtn = document.getElementById('codecExampleBtn');
+    if (exampleBtn) exampleBtn.addEventListener('click', function() {
+        // "荷花"的 UTF-8 字节（E88D B7E8 8AB1）被错误按 GBK 解码后的乱码形态
+        input.value = '鑽疯姳';
+        resultBox.style.display = 'none';
+        if (tip) tip.textContent = '提示：已填入示例乱码"鑽疯姳"，点击"转 换"查看还原结果（应为"荷花"）。';
+    });
+
+    var clearBtn = document.getElementById('codecClearBtn');
+    if (clearBtn) clearBtn.addEventListener('click', function() {
+        input.value = '';
+        resultBox.style.display = 'none';
+        if (tip) tip.textContent = '提示：将乱码文本粘贴到上方输入框后点击"转 换"。';
+    });
+})();
 </script>
 
 </body>
