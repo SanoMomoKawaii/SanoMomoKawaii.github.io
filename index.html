@@ -2177,6 +2177,332 @@ body.dark-mode #page-daily .login-status {
 #page-tv .tv-popup-ad .ad-submit:hover { background: linear-gradient(180deg, #ff3399 0%, #ee0077 100%); }
 
 /* ============================================================
+   #page-police 样式（归泽市公安局 - 千禧复古）
+   ============================================================ */
+#page-police {
+    font-family: "宋体", "SimSun", "Times New Roman", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(45deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(315deg, #c9c6c0 25%, #d4d0c8 25%);
+    background-position: 10px 0, 10px 0, 0 0, 0 0;
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+#page-police .police-top-banner {
+    background: linear-gradient(180deg, #1a3a5c 0%, #0f2840 100%);
+    color: #ffd700;
+    text-align: center;
+    padding: 8px 0;
+    font-weight: bold;
+    border-bottom: 2px solid #ffd700;
+    text-shadow: 1px 1px 2px #000;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+#page-police .police-top-banner span { color: #fff; margin: 0 8px; }
+
+#page-police .police-header {
+    background: linear-gradient(180deg, #ffffff 0%, #e8e4dc 100%);
+    border-top: 3px solid #1a3a5c;
+    border-bottom: 3px solid #1a3a5c;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+#page-police .police-header h1 {
+    font-family: "华文中宋", "STZhongsong", "SimSun", serif;
+    font-size: 42px;
+    color: #1a3a5c;
+    text-shadow: 2px 2px 0 #ffd700, 4px 4px 6px rgba(0,0,0,0.3);
+    letter-spacing: 8px;
+    font-weight: bold;
+}
+
+#page-police .police-subtitle { font-size: 14px; color: #555; margin-top: 8px; letter-spacing: 4px; }
+
+#page-police .police-subtitle-en {
+    font-size: 12px;
+    color: #888;
+    margin-top: 4px;
+    font-family: "Times New Roman", serif;
+    font-style: italic;
+}
+
+#page-police .police-header-deco { position: absolute; top: 20px; font-size: 24px; }
+#page-police .police-header-deco.left { left: 30px; }
+#page-police .police-header-deco.right { right: 30px; }
+
+#page-police .police-deco-line {
+    height: 6px;
+    background: repeating-linear-gradient(90deg, #1a3a5c 0, #1a3a5c 20px, #ffd700 20px, #ffd700 40px);
+}
+
+#page-police .police-navbar {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    border-top: 1px solid #d40010;
+    border-bottom: 2px solid #5a0000;
+    padding: 0;
+}
+
+#page-police .police-navbar ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; }
+
+#page-police .police-navbar li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 24px;
+    font-size: 14px;
+    border-right: 1px solid #d40010;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#page-police .police-navbar li:first-child a { border-left: 1px solid #d40010; }
+
+#page-police .police-navbar li a:hover,
+#page-police .police-navbar li a.police-active {
+    background: linear-gradient(180deg, #d40010 0%, #a00000 100%);
+    color: #ffd700;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-police .police-container {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+#page-police .police-notice-bar {
+    background: #fffbe6;
+    border-bottom: 1px dashed #c0a040;
+    padding: 6px 20px;
+    font-size: 12px;
+    color: #6b4500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page-police .police-marquee { flex: 1; overflow: hidden; white-space: nowrap; margin: 0 15px; }
+#page-police .police-date { color: #1a3a5c; font-weight: bold; }
+#page-police .police-notice-tag { color: #b8000f; }
+
+#page-police .police-main { display: grid; grid-template-columns: 3fr 2fr; gap: 0; padding: 0; }
+#page-police .police-col { padding: 15px; }
+#page-police .police-col-left { border-right: 1px dashed #b0b0b0; }
+
+#page-police .police-section-title {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    color: #fff;
+    padding: 6px 12px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #1a3a5c;
+    box-shadow: inset 0 1px 0 #8a9abc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page-police .police-section-title .police-more { font-size: 11px; font-weight: normal; color: #ffd700; text-decoration: none; }
+#page-police .police-section-title .police-more:hover { text-decoration: underline; }
+#page-police .police-section-title .police-hot { font-size: 11px; font-weight: normal; color: #ffd700; letter-spacing: 2px; }
+
+#page-police .police-news-list { list-style: none; }
+
+#page-police .police-news-list li {
+    padding: 6px 0;
+    border-bottom: 1px dotted #d0d0d0;
+    font-size: 13px;
+    line-height: 1.8;
+    display: flex;
+    align-items: center;
+}
+
+#page-police .police-news-list li::before { content: "▶"; color: #b8000f; margin-right: 8px; font-size: 10px; }
+
+#page-police .police-news-list li a { color: #1a3a5c; text-decoration: none; flex: 1; }
+
+#page-police .police-news-list li a:hover { color: #b8000f; text-decoration: underline; }
+
+#page-police .police-news-list li .police-date {
+    color: #888;
+    font-size: 11px;
+    font-family: "Times New Roman", serif;
+}
+
+#page-police .police-baby-home { padding: 15px 15px 20px; border-top: 1px dashed #b0b0b0; }
+
+#page-police .police-baby-intro { font-size: 12px; color: #555; line-height: 1.8; margin-bottom: 10px; text-indent: 2em; }
+
+#page-police .police-baby-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+
+#page-police .police-baby-table th {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    padding: 6px 8px;
+    border: 1px solid #6b0000;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-police .police-baby-table td { border: 1px solid #b0b0b0; padding: 6px 8px; }
+#page-police .police-baby-table tr:nth-child(even) td { background: #f5f5f0; }
+#page-police .police-baby-table td.police-baby-photo { text-align: center; font-size: 20px; width: 44px; }
+
+#page-police .police-baby-warn { margin-top: 10px; font-size: 11px; color: #b8000f; letter-spacing: 1px; }
+
+#page-police .police-footer {
+    background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
+    color: #c0d0e0;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    border-top: 3px solid #b8000f;
+}
+
+#page-police .police-footer .police-footer-links { margin-bottom: 10px; }
+
+#page-police .police-footer .police-footer-links a { color: #ffd700; text-decoration: none; margin: 0 8px; }
+
+#page-police .police-footer .police-footer-links a:hover { text-decoration: underline; }
+
+#page-police .police-footer .police-copyright { color: #8a9abc; line-height: 1.8; }
+
+/* ===== 宝贝回家 恐怖互动 ===== */
+#page-police .police-baby-table td.police-cursed-cell {
+    color: #b00000;
+    text-shadow: 0 0 8px rgba(176,0,0,0.8), 0 0 16px rgba(176,0,0,0.4);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* 全页诅咒模式（停留10秒触发） */
+#page-police.police-cursed {
+    background: #0a0000;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(120,0,0,0.5) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(80,0,0,0.4) 0%, transparent 50%),
+        linear-gradient(180deg, #0a0000 0%, #050000 100%);
+    background-attachment: fixed;
+    color: #c5a87a;
+}
+
+#page-police.police-cursed::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: repeating-linear-gradient(0deg, transparent 0, transparent 2px, rgba(0,0,0,0.08) 2px, rgba(0,0,0,0.08) 4px);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+#page-police.police-cursed .police-top-banner {
+    background: linear-gradient(180deg, #3a0505 0%, #1a0000 100%);
+    color: #c5a87a;
+    border-bottom-color: #5a1a10;
+}
+
+#page-police.police-cursed .police-header {
+    background: linear-gradient(180deg, #15100a 0%, #0f0a06 100%);
+    border-top-color: #5a1a10;
+    border-bottom-color: #5a1a10;
+}
+
+#page-police.police-cursed .police-header h1 {
+    color: #8b1a1a;
+    text-shadow: 2px 2px 0 #1a0000, 0 0 18px rgba(139,26,26,0.8);
+}
+
+#page-police.police-cursed .police-subtitle { color: #6a4530; }
+#page-police.police-cursed .police-subtitle-en { color: #5a3a2a; }
+
+#page-police.police-cursed .police-deco-line {
+    background: repeating-linear-gradient(90deg, #5a1a10 0, #5a1a10 20px, #3a1008 20px, #3a1008 40px);
+}
+
+#page-police.police-cursed .police-navbar {
+    background: linear-gradient(180deg, #3a0000 0%, #1a0000 100%);
+    border-top-color: #3a0000;
+    border-bottom-color: #0a0000;
+}
+
+#page-police.police-cursed .police-navbar li a { border-right-color: #3a0000; color: #a59575; }
+
+#page-police.police-cursed .police-navbar li:first-child a { border-left-color: #3a0000; }
+
+#page-police.police-cursed .police-navbar li a:hover,
+#page-police.police-cursed .police-navbar li a.police-active {
+    background: linear-gradient(180deg, #5a0000 0%, #3a0000 100%);
+    color: #d4582a;
+}
+
+#page-police.police-cursed .police-container {
+    background: #15100a;
+    border-left-color: #3a1008;
+    border-right-color: #3a1008;
+    box-shadow: 0 0 30px rgba(120,0,0,0.5);
+}
+
+#page-police.police-cursed .police-notice-bar {
+    background: #15100a;
+    border-bottom-color: #3a1008;
+    color: #8a6a4a;
+}
+
+#page-police.police-cursed .police-section-title {
+    background: linear-gradient(180deg, #3a1008 0%, #1a0505 100%);
+    color: #d4582a;
+    border-color: #2a0000;
+    box-shadow: inset 0 1px 0 #5a2a1a;
+}
+
+#page-police.police-cursed .police-news-list li { border-bottom-color: #3a1008; }
+#page-police.police-cursed .police-news-list li::before { color: #8b1a1a; }
+#page-police.police-cursed .police-news-list li a { color: #8a6a4a; }
+#page-police.police-cursed .police-news-list li a:hover { color: #d4582a; }
+#page-police.police-cursed .police-news-list li .police-date { color: #5a3a2a; }
+
+#page-police.police-cursed .police-baby-home { border-top-color: #3a1008; }
+#page-police.police-cursed .police-baby-intro { color: #6a4a3a; }
+
+#page-police.police-cursed .police-baby-table th {
+    background: linear-gradient(180deg, #5a0000 0%, #2a0000 100%);
+    color: #d4582a;
+    border-color: #1a0000;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-police.police-cursed .police-baby-table td { border-color: #3a1010; color: #b08a6a; }
+#page-police.police-cursed .police-baby-table tr:nth-child(even) td { background: #1a0f0a; }
+
+#page-police.police-cursed .police-baby-table td.police-cursed-cell {
+    color: #d00000;
+    text-shadow: 0 0 10px rgba(208,0,0,0.9), 0 0 20px rgba(208,0,0,0.5);
+}
+
+#page-police.police-cursed .police-baby-warn { color: #8b1a1a; text-shadow: 0 0 6px rgba(139,26,26,0.6); }
+
+#page-police.police-cursed .police-footer {
+    background: linear-gradient(180deg, #1a0000 0%, #0a0000 100%);
+    color: #5a3a2a;
+    border-top-color: #5a1a10;
+}
+
+/* ============================================================
    #page-404 样式（千禧复古404）
    ============================================================ */
 #page-404 {
@@ -3189,7 +3515,7 @@ body.dark-mode #page-daily .login-status {
 #page-museum .museum-buy-row input[readonly] {
     background: #f0f0f0;
     color: #888;
-    cursor: not-allowed;
+    cursor: pointer;
 }
 
 #page-museum .museum-buy-buttons {
@@ -3219,6 +3545,14 @@ body.dark-mode #page-daily .login-status {
     background: linear-gradient(180deg, #d40010 0%, #a00000 100%);
 }
 
+#page-museum #museumBuyConfirm:disabled {
+    background: #b8b4ac;
+    color: #666;
+    border-color: #888;
+    cursor: not-allowed;
+    text-shadow: none;
+}
+
 #page-museum #museumBuyCancel {
     background: #e8e4dc;
     color: #333;
@@ -3226,49 +3560,6 @@ body.dark-mode #page-daily .login-status {
 
 #page-museum #museumBuyCancel:hover {
     background: #d4d0c8;
-}
-
-/* 地址自动填入动画层 */
-#page-museum .museum-addr-overlay {
-    position: fixed;
-    top: 0; left: 0; right: 0; bottom: 0;
-    background: rgba(0,0,0,0.88);
-    z-index: 150;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    color: #ffd700;
-    font-family: "宋体", serif;
-    text-align: center;
-}
-
-#page-museum .museum-addr-overlay.show { display: flex; }
-
-#page-museum .museum-addr-label {
-    font-size: 24px;
-    letter-spacing: 4px;
-    margin-bottom: 16px;
-    color: #fff;
-}
-
-#page-museum .museum-addr-text {
-    font-size: 36px;
-    letter-spacing: 6px;
-    color: #ffd700;
-    text-shadow: 0 0 10px rgba(255,215,0,0.6);
-    min-height: 50px;
-}
-
-#page-museum .museum-addr-char {
-    display: inline-block;
-    opacity: 0;
-    animation: museum-type-in 0.4s ease forwards;
-}
-
-@keyframes museum-type-in {
-    0% { opacity: 0; filter: blur(6px); transform: translateY(8px); }
-    100% { opacity: 1; filter: blur(0); transform: translateY(0); }
 }
 
 /* 第一災 血災 全屏覆盖 */
@@ -3315,6 +3606,73 @@ body.dark-mode #page-daily .login-status {
     0% { opacity: 1; filter: blur(0); transform: translateY(0) scale(1) rotate(0deg); }
     50% { opacity: 0.5; filter: blur(4px); transform: translateY(-20px) scale(1.05) rotate(2deg); }
     100% { opacity: 0; filter: blur(20px); transform: translateY(-80px) scale(1.2) rotate(5deg); }
+}
+
+/* ========== 关于我们 tab ========== */
+#page-museum .museum-about-intro p {
+    font-size: 13px;
+    color: #333;
+    line-height: 1.9;
+    text-indent: 2em;
+    margin-bottom: 10px;
+}
+
+#page-museum .museum-staff-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+#page-museum .museum-staff-card {
+    border: 1px solid #8b0000;
+    background: #fffbe6;
+    padding: 10px 14px;
+}
+
+#page-museum .museum-staff-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #8b0000;
+}
+
+#page-museum .museum-staff-role {
+    font-size: 12px;
+    color: #555;
+    margin: 3px 0 6px;
+    border-bottom: 1px dashed #c0a040;
+    padding-bottom: 5px;
+}
+
+#page-museum .museum-staff-desc {
+    font-size: 12px;
+    color: #333;
+    line-height: 1.6;
+}
+
+#page-museum .museum-news-list {
+    list-style: none;
+}
+
+#page-museum .museum-news-list li {
+    display: flex;
+    padding: 7px 0;
+    border-bottom: 1px dotted #d0d0d0;
+    font-size: 13px;
+    align-items: center;
+}
+
+#page-museum .museum-news-list .museum-news-date {
+    color: #888;
+    font-family: "Times New Roman", serif;
+    font-size: 11px;
+    width: 90px;
+    flex-shrink: 0;
+}
+
+#page-museum .museum-news-list .museum-news-text {
+    color: #1a3a5c;
+    flex: 1;
 }
 
 /* ========== 归泽市图书馆 ========== */
@@ -3703,7 +4061,7 @@ body.dark-mode #page-daily .login-status {
         <strong>友情链接：</strong>
         <a href="#daily">归泽日报</a>|
         <a href="#tv">归泽电视台</a>|
-        <a href="#">归泽市公安局</a>|
+        <a href="#police">归泽市公安局</a>|
         <a href="#">归泽市教育局</a>|
         <a href="#library">归泽市图书馆</a>|
         <a href="#museum">归泽市博物馆</a>|
@@ -4365,6 +4723,11 @@ body.dark-mode #page-daily .login-status {
                 </div>
 
                 <!-- 更多条目由用户后期设定 -->
+                <div class="article cursed" id="dailyHedgehogArticle" style="display:none;">
+                    <h3><a href="javascript:void(0)" id="dailyHedgehogLink" style="color:inherit;text-decoration:none;">2010年归泽市刺猬尸体案<span class="warning-tag">已归档</span></a></h3>
+                    <div class="byline">档案编号：DR-002 · 整理人：编辑部 · 2010年8月</div>
+                    <p>自2009年，归泽市开始出现女婴女童失踪案件，公安机关搜查未果，市民质疑存在拐卖人口行为并前往市政府示威……2010年5月16日，市第一人民医院收治首批异常男婴，患儿皮肤浮现灰白色圆点后长出尖刺；同期全市下水道、居民区内频繁出现死刺猬，尸体堵塞排水系统，多处污水倒灌。公安机关已介入调查。</p>
+                </div>
 
                 <div class="article" style="border-bottom:none;opacity:0.6;font-style:italic;color:#5a4530;font-size:12px;">
                     ▍ 其他灾祸记录待整理 ▍<br>
@@ -4387,11 +4750,11 @@ body.dark-mode #page-daily .login-status {
 
                 <div class="section-title" style="margin-top:18px;">◆ 档案统计</div>
                 <div style="font-size:12px;color:#9a8a65;line-height:1.9;padding:4px 0;">
-                    <strong>已归档：</strong>1 条<br>
+                    <strong>已归档：</strong><span id="dailyArchiveCount">1</span> 条<br>
                     <strong>待整理：</strong>— 条<br>
                     <strong>封存：</strong>— 条<br>
                     <strong>最早记录：</strong>2003年<br>
-                    <strong>最近更新：</strong>2003年8月
+                    <strong>最近更新：</strong><span id="dailyArchiveUpdate">2003年8月</span>
                 </div>
             </div>
         </div>
@@ -4428,6 +4791,25 @@ body.dark-mode #page-daily .login-status {
             <p style="margin-bottom:12px;text-indent:2em;">11月8日，据统计，在水库染血事件后痊愈的数名绝症患者中，有五人开始浑身流血，密咎区大量居民楼用水变成一片血红，该事件引起了群众对供水安全的强烈不安和严重不满。</p>
             <p style="margin-bottom:12px;text-indent:2em;">据悉，归泽市电视台已经报道该水库的相关事件，电视台陆续跟进了有关福溪水库的新闻。</p>
             <p style="text-indent:2em;color:#5a4530;font-style:italic;">本档案暂时封存，等待进一步线索。</p>
+        </div>
+    </div>
+</div>
+
+<!-- 档案详情弹窗 DR-002 -->
+<div class="login-mask" id="dailyHedgehogMask" style="display:none;align-items:center;justify-content:center;">
+    <div style="background:#15140e;border:2px outset #3a2010;width:680px;max-height:85vh;overflow-y:auto;box-shadow:4px 4px 16px rgba(0,0,0,0.6);">
+        <div style="background:linear-gradient(180deg,#3a2010 0%,#2a1010 100%);color:#c5a87a;padding:8px 14px;font-weight:bold;display:flex;justify-content:space-between;align-items:center;">
+            <span>档案详情 · DR-002</span>
+            <span style="cursor:pointer;border:1px solid #c5a87a;width:18px;height:18px;text-align:center;line-height:16px;font-size:12px;" id="dailyHedgehogClose">×</span>
+        </div>
+        <div style="padding:20px 24px;color:#9a8a65;font-size:13px;line-height:2;" id="dailyHedgehogBody">
+            <h3 style="color:#8b2a1a;font-size:18px;margin-bottom:8px;font-family:华文中宋,serif;">2010年归泽市刺猬尸体案</h3>
+            <div style="color:#5a4530;font-size:11px;margin-bottom:14px;">档案编号：DR-002 · 整理人：编辑部 · 2010年8月</div>
+            <p style="margin-bottom:12px;text-indent:2em;">自2009年，归泽市开始出现女婴女童失踪案件，公安机关经过搜查未果，市民普遍质疑贩卖人口行为存在，在市政府进行了为期三天的示威，要求严查人贩子，但是最后经过省公安厅工作组的调查，仍然无法找到失踪女童，为此，归泽市市政府受到省委省政府严厉警告。</p>
+            <p style="margin-bottom:12px;text-indent:2em;">2010年5月16日，归泽市第一人民医院收治首批异常男婴，患儿出生不满一月，起初彻夜发出尖锐啼哭，随后皮肤表面浮现密集灰白色圆点，约一个月后圆点中心长出硬化尖刺，多名护理人员表示不愿意接触这些婴儿。至6月底，此类病例已扩散至全市多家医院，累计报告41例，其中7名患儿不治身亡。另外有数起男童投水事件，数名2-5岁的男童不顾家人阻拦试图投水，虽然绝大多数被家人阻止，但仍然有五起男童投水溺亡事件。</p>
+            <p style="margin-bottom:12px;text-indent:2em;">同期，归泽市第三人民医院及多个居民区下水道、卫生间、楼道内频繁出现死刺猬，最初每日数十只，至7月激增至数以百计，尸体堵塞排水系统，导致多处污水倒灌。</p>
+            <p style="margin-bottom:12px;text-indent:2em;">6月18日起，市公安局接到群众报警，居民区内出现大量刺猬尸体，在夜间有大量刺猬在居民区的水域边发出尖叫声，严重影响市民休息，死亡的刺猬堵塞道路，腐烂后严重影响卫生。7月下旬，刺猬尸体蔓延至街头巷尾，清晨出门可见密集堆积于门槛、花坛与路沿，部分路段需动用铲车清理。更多区域出现动物尖叫和哭泣声，刺猬尸体数量暴增。</p>
+            <p style="text-indent:2em;">公安机关已经介入调查。</p>
         </div>
     </div>
 </div>
@@ -4801,6 +5183,48 @@ body.dark-mode #page-daily .login-status {
         </div>
     </div>
 
+    <!-- 区域C：关于我们 -->
+    <div class="museum-tab" id="museumTabAbout">
+        <div class="museum-section-title">◇ 关于我们 · 归泽市博物馆简介</div>
+        <div class="museum-about-intro">
+            <p>归泽市博物馆始建于1958年，是国家二级博物馆，馆藏文物三万余件，涵盖从新石器时代至近现代的各类文物精品。博物馆集收藏、研究、展示、教育于一体，是归泽市重要的公共文化服务机构。</p>
+            <p>博物馆内设考古部、藏品部、陈列部、宣教部、文物保护中心及宗教与民俗研究板块等部门，现有在职员工86人，其中高级职称研究人员12人。近年来，博物馆先后完成福溪水库水下考古、归泽宋墓群抢救性发掘等重点项目，多项成果获得省市表彰。</p>
+        </div>
+
+        <div class="museum-section-title">◇ 馆领导与专家团队</div>
+        <div class="museum-staff-grid">
+            <div class="museum-staff-card">
+                <div class="museum-staff-name">孙建国</div>
+                <div class="museum-staff-role">馆长 · 研究员</div>
+                <div class="museum-staff-desc">主持馆全面工作，长期从事商周青铜器研究，曾主持归泽方鼎的修复与定级工作。</div>
+            </div>
+            <div class="museum-staff-card">
+                <div class="museum-staff-name">周丽华</div>
+                <div class="museum-staff-role">副馆长 · 副研究馆员</div>
+                <div class="museum-staff-desc">分管藏品保管与文物保护修复工作，牵头建立馆藏文物数字化档案系统。</div>
+            </div>
+            <div class="museum-staff-card">
+                <div class="museum-staff-name">林佑明</div>
+                <div class="museum-staff-role">考古部主任 · 研究员</div>
+                <div class="museum-staff-desc">主持福溪水库水下考古调查与福溪娘娘庙遗址发掘，参与宋代简牍释读工作。</div>
+            </div>
+            <div class="museum-staff-card">
+                <div class="museum-staff-name">许劲</div>
+                <div class="museum-staff-role">宗教与民俗板块负责人 · 博士</div>
+                <div class="museum-staff-desc">古文字学领域专家，2026年8月入职，主持馆藏简牍、竹简等古文字材料的整理与释读。</div>
+            </div>
+        </div>
+
+        <div class="museum-section-title">◇ 人员变动新闻</div>
+        <ul class="museum-news-list">
+            <li><span class="museum-news-date">2026-08-18</span><span class="museum-news-text">热烈欢迎古文字学领域专家许劲博士入职成为我市博物馆宗教与民俗板块负责人。</span></li>
+            <li><span class="museum-news-date">2026-07-30</span><span class="museum-news-text">我馆三名青年研究员赴省考古研究院参加田野考古培训班，顺利结业。</span></li>
+            <li><span class="museum-news-date">2026-06-25</span><span class="museum-news-text">原陈列部主任张伟同志光荣退休，馆领导班子为其举行欢送会。</span></li>
+            <li><span class="museum-news-date">2026-05-12</span><span class="museum-news-text">我馆公开招聘文物保护修复技术人员，共37人报名参加笔试。</span></li>
+            <li><span class="museum-news-date">2026-03-02</span><span class="museum-news-text">宣教部讲解员李雯获评全市"十佳讲解员"称号。</span></li>
+        </ul>
+    </div>
+
 </div>
 
 <!-- 购买表单弹窗 -->
@@ -4824,16 +5248,10 @@ body.dark-mode #page-daily .login-status {
             <input type="text" id="museumBuyAddr" placeholder="请输入收货地址" readonly>
         </div>
         <div class="museum-buy-buttons">
-            <button id="museumBuyConfirm">确认购买</button>
+            <button id="museumBuyConfirm" disabled>确认购买</button>
             <button id="museumBuyCancel">取 消</button>
         </div>
     </div>
-</div>
-
-<!-- 地址自动填入动画层 -->
-<div class="museum-addr-overlay" id="museumAddrOverlay">
-    <div class="museum-addr-label">收货地址：</div>
-    <div class="museum-addr-text" id="museumAddrText"></div>
 </div>
 
 <!-- 第一災 血災 全屏覆盖 -->
@@ -4872,7 +5290,7 @@ body.dark-mode #page-daily .login-status {
             <button>检 索</button>
         </div>
         <div class="lib-main">
-            <div class="lib-section-title">◇ 古籍善本目录（共 16 册）</div>
+            <div class="lib-section-title">◇ 古籍善本目录（共 28 册）</div>
             <div class="book-grid">
                 <div class="book-card"><div class="b-title" id="lunyuTitle" style="cursor:pointer;">论 语</div><div class="b-meta">春秋 · 孔子门人辑</div><div class="b-desc">儒家经典，记录孔子及其弟子言行，共二十篇。</div></div>
                 <div class="book-card"><div class="b-title">道德经</div><div class="b-meta">春秋 · 老子</div><div class="b-desc">道家根本经典，分道经、德经上下篇，约五千言。</div></div>
@@ -4891,9 +5309,21 @@ body.dark-mode #page-daily .login-status {
                 <div class="book-card"><div class="b-title">本草纲目</div><div class="b-meta">明 · 李时珍</div><div class="b-desc">中药学集大成之作，收录药物1892种，附方一万一千余首。</div></div>
                 <div class="book-card exodus">
                     <div class="b-title" id="exodusTitle">出埃及记</div>
-                    <div class="b-meta">佚名 译 · 不明</div>
-                    <div class="b-desc">馆藏编号 GZ-IX-0007。书页残损严重，来历存疑，仅限馆内阅览。</div>
+                    <div class="b-meta">希伯来圣经 · 佚名</div>
+                    <div class="b-desc">旧约圣经第二卷，记述以色列人在摩西率领下离开埃及、出红海、于西奈山立约的经过，共四十章。</div>
                 </div>
+                <div class="book-card"><div class="b-title">周 易</div><div class="b-meta">先秦 · 佚名</div><div class="b-desc">群经之首，以卦爻象数阐述阴阳变化之道，含卦辞、爻辞及易传十翼。</div></div>
+                <div class="book-card"><div class="b-title">尚 书</div><div class="b-meta">先秦 · 佚名</div><div class="b-desc">我国最早的历史文献汇编，记载虞夏商周之政令典谟，为后世史书之祖。</div></div>
+                <div class="book-card"><div class="b-title">礼 记</div><div class="b-meta">西汉 · 戴圣 编</div><div class="b-desc">儒家礼学经典，辑录先秦典章制度、礼乐教化与修身治国之道。</div></div>
+                <div class="book-card"><div class="b-title">左 传</div><div class="b-meta">春秋 · 左丘明</div><div class="b-desc">编年体史学巨著，详载春秋列国史事，叙事生动，为古文典范。</div></div>
+                <div class="book-card"><div class="b-title">孙子兵法</div><div class="b-meta">春秋 · 孙武</div><div class="b-desc">我国现存最早最完整的兵学经典，凡十三篇，影响深远。</div></div>
+                <div class="book-card"><div class="b-title">山海经</div><div class="b-meta">先秦 · 佚名</div><div class="b-desc">上古地理博物之书，记载山川物产、邦国部族与奇珍异兽、神话传说。</div></div>
+                <div class="book-card"><div class="b-title">说文解字</div><div class="b-meta">东汉 · 许慎</div><div class="b-desc">中国第一部系统分析汉字字形、考究字音字源的字典，收字九千余。</div></div>
+                <div class="book-card"><div class="b-title">世说新语</div><div class="b-meta">南朝宋 · 刘义庆</div><div class="b-desc">笔记小说名著，记汉末至东晋名士清谈言行、轶闻趣事。</div></div>
+                <div class="book-card"><div class="b-title">大唐西域记</div><div class="b-meta">唐 · 玄奘</div><div class="b-desc">玄奘西行求法见闻录，为研究中亚、南亚古代历史地理之要籍。</div></div>
+                <div class="book-card"><div class="b-title">聊斋志异</div><div class="b-meta">清 · 蒲松龄</div><div class="b-desc">文言短篇小说集，借狐鬼花妖写世态人情，想象奇诡，脍炙人口。</div></div>
+                <div class="book-card"><div class="b-title">红楼梦</div><div class="b-meta">清 · 曹雪芹</div><div class="b-desc">古典小说巅峰之作，以贾府兴衰为纲，写尽世态人情与儿女悲欢。</div></div>
+                <div class="book-card"><div class="b-title">古文观止</div><div class="b-meta">清 · 吴楚材 吴调侯 编</div><div class="b-desc">历代散文精品选本，上起先秦下迄明末，凡二百二十二篇，流传极广。</div></div>
             </div>
         </div>
         <div class="lib-footer">
@@ -4967,6 +5397,107 @@ body.dark-mode #page-daily .login-status {
             </div>
         </div>
     </div>
+</section>
+
+<!-- ========== 归泽市公安局（#police） ========== -->
+<section class="page" id="page-police" style="display:none">
+
+<div class="police-top-banner">
+    <span>★</span> 欢迎访问归泽市公安局门户网站 <span>★</span> 立警为公 执法为民 <span>★</span> 报警电话：110
+</div>
+
+<div class="police-header">
+    <div class="police-header-deco left">⚖</div>
+    <div class="police-header-deco right">⚖</div>
+    <h1>归泽市公安局</h1>
+    <div class="police-subtitle">GUI ZE SHI GONG AN JU</div>
+    <div class="police-subtitle-en">Guize Municipal Public Security Bureau</div>
+</div>
+
+<div class="police-deco-line"></div>
+
+<div class="police-navbar">
+    <ul>
+        <li><a href="javascript:void(0)" class="police-active">首页</a></li>
+        <li><a href="javascript:void(0)">警务资讯</a></li>
+        <li><a href="javascript:void(0)">网上服务</a></li>
+        <li><a href="javascript:void(0)">警民互动</a></li>
+        <li><a href="javascript:void(0)">信息公开</a></li>
+        <li><a href="javascript:void(0)">队伍建设</a></li>
+    </ul>
+</div>
+
+<div class="police-container">
+
+    <div class="police-notice-bar">
+        <span class="police-date" id="policeDate"></span>
+        <div class="police-marquee">
+            ★ 全市公安机关夏季治安打击整治"百日行动"成效显著 ★ 我市"雪亮工程"建设全面完成 ★ 谨防电信网络诈骗 不轻信 不转账 不透露 ★
+        </div>
+        <span class="police-notice-tag">[警方提示]</span>
+    </div>
+
+    <div class="police-main">
+        <div class="police-col police-col-left">
+            <div class="police-section-title">
+                <span>◇ 警务要闻</span>
+                <a href="javascript:void(0)" class="police-more">更多&gt;&gt;</a>
+            </div>
+            <ul class="police-news-list">
+                <li><a href="javascript:void(0)">市公安局召开夏季治安打击整治专项行动部署会议</a><span class="police-date">2026-08-16</span></li>
+                <li><a href="javascript:void(0)">市三院护士张悦轩为失踪儿童家长开展心理辅导 用爱心抚平伤痛</a><span class="police-date">2026-08-14</span></li>
+                <li><a href="javascript:void(0)">全市道路交通安全隐患排查整治工作有序推进</a><span class="police-date">2026-08-12</span></li>
+                <li><a href="javascript:void(0)">市公安局开展防范电信网络诈骗宣传进社区活动</a><span class="police-date">2026-08-10</span></li>
+                <li><a href="javascript:void(0)">我市打击拐卖妇女儿童犯罪专项行动取得阶段性成果</a><span class="police-date">2026-08-08</span></li>
+                <li><a href="javascript:void(0)">公安英模事迹巡回报告会在我市举行</a><span class="police-date">2026-08-05</span></li>
+                <li><a href="javascript:void(0)">市公安局户政窗口推出"周末不打烊"便民服务</a><span class="police-date">2026-08-02</span></li>
+            </ul>
+        </div>
+        <div class="police-col police-col-right">
+            <div class="police-section-title">
+                <span>◇ 通知公告</span>
+            </div>
+            <ul class="police-news-list">
+                <li><a href="javascript:void(0)">关于归泽市部分路段实行交通管制的通告</a><span class="police-date">2026-08-15</span></li>
+                <li><a href="javascript:void(0)">2026年公开招聘辅警拟录用人员公示</a><span class="police-date">2026-08-11</span></li>
+                <li><a href="javascript:void(0)">关于加强暑期未成年人安全保护工作的通知</a><span class="police-date">2026-08-07</span></li>
+                <li><a href="javascript:void(0)">关于开展全市出租屋和流动人口清查行动的通告</a><span class="police-date">2026-08-03</span></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="police-baby-home">
+        <div class="police-section-title">
+            <span>◇ 宝贝回家 · 失踪儿童信息</span>
+            <span class="police-hot">求助热线：110</span>
+        </div>
+        <p class="police-baby-intro">每一个孩子都是一个家庭的希望。如您见过以下儿童，或掌握相关线索，请立即拨打 110 或与归泽市公安局刑侦支队联系。您的每一次关注与转发，都可能让一个家庭重获团圆。</p>
+        <table class="police-baby-table">
+            <tr><th>照片</th><th>姓名</th><th>性别</th><th>出生年月</th><th>失踪时间</th><th>失踪地点</th><th>特征描述</th></tr>
+            <tr><td class="police-baby-photo">👧</td><td>林小雨</td><td>女</td><td>2007年3月</td><td>2009年6月14日</td><td>墨水湖公园东门附近</td><td>失踪时穿粉红色连衣裙，扎双辫，身高约90厘米</td></tr>
+            <tr><td class="police-baby-photo">👧</td><td>王梓涵</td><td>女</td><td>2006年9月</td><td>2009年8月2日</td><td>归泽老街集市</td><td>上穿白色短袖，下穿蓝色短裤，身高约95厘米</td></tr>
+            <tr><td class="police-baby-photo">👧</td><td>陈语嫣</td><td>女</td><td>2008年1月</td><td>2009年10月19日</td><td>市第二幼儿园放学途中</td><td>背粉色小书包，左眼角有小痣，身高约85厘米</td></tr>
+            <tr><td class="police-baby-photo">👧</td><td>李梦琪</td><td>女</td><td>2007年11月</td><td>2010年3月8日</td><td>归泽新区公交站附近</td><td>穿红色外套，头戴黄色小帽，身高约88厘米</td></tr>
+            <tr><td class="police-baby-photo">👧</td><td>赵若曦</td><td>女</td><td>2008年6月</td><td>2010年5月22日</td><td>市第三人民医院门口</td><td>穿蓝白条纹上衣，右脚踝有胎记，身高约82厘米</td></tr>
+        </table>
+        <div class="police-baby-warn">⚠ 本栏目信息由市公安局刑侦支队提供 · 请勿传播未经核实的谣言 · 发现线索请第一时间报警</div>
+    </div>
+
+</div>
+
+<div class="police-footer">
+    <div class="police-footer-links">
+        <a href="#home">返回市政府</a>|
+        <a href="javascript:void(0)">局长信箱</a>|
+        <a href="javascript:void(0)">网站地图</a>|
+        <a href="javascript:void(0)">联系我们</a>
+    </div>
+    <div class="police-copyright">
+        归泽市公安局 · 地址：归泽市平安路8号 · 报警电话：110 &nbsp; 监督电话：0532-87654321<br>
+        网站备案号：鲁ICP备0000006号 &nbsp; 归泽公安 版权所有
+    </div>
+</div>
+
 </section>
 
 <script>
@@ -5478,6 +6009,8 @@ function doLogin() {
         loginBtn.style.display = 'none';
         logoutBtn.style.display = 'inline-block';
         loginStatus.textContent = '已登录：编辑部';
+        // 检查第二档案是否已解锁（第一災完成后显示）
+        if (typeof checkDailyHedgehogUnlock === 'function') checkDailyHedgehogUnlock();
         // 清空输入
         loginUser.value = '';
         loginPass.value = '';
@@ -5511,6 +6044,28 @@ logoutBtn.addEventListener('click', function() {
     var artLink = document.getElementById('dailyBloodArticle');
     var mask = document.getElementById('dailyArticleMask');
     var close = document.getElementById('dailyArticleClose');
+    if (artLink && mask) {
+        artLink.addEventListener('click', function() {
+            mask.style.display = 'flex';
+        });
+    }
+    if (close && mask) {
+        close.addEventListener('click', function() {
+            mask.style.display = 'none';
+        });
+    }
+    if (mask) {
+        mask.addEventListener('click', function(e) {
+            if (e.target === mask) mask.style.display = 'none';
+        });
+    }
+})();
+
+// 归泽日报档案详情弹窗 DR-002（刺猬尸体案）
+(function() {
+    var artLink = document.getElementById('dailyHedgehogLink');
+    var mask = document.getElementById('dailyHedgehogMask');
+    var close = document.getElementById('dailyHedgehogClose');
     if (artLink && mask) {
         artLink.addEventListener('click', function() {
             mask.style.display = 'flex';
@@ -5570,6 +6125,7 @@ function showPage(hash) {
     else if (route === 'museum') target = '#page-museum';
     else if (route === 'library') target = '#page-library';
     else if (route === 'library-book') target = '#page-library-book';
+    else if (route === 'police') target = '#page-police';
     else if (route === 'tv-search') { target = '#page-tv-search'; renderTvSearchResults(q); }
     else if (route === 'tv-article') { target = '#page-tv-article'; renderTvArticle(q); }
     else target = '#page-home';
@@ -5938,17 +6494,31 @@ function updateMuseumDate() {
 }
 updateMuseumDate();
 
-// 导航切换：文创商城独立一个tab；其余均显示馆藏精品
+// 导航切换：文创商城、关于我们独立tab；其余均显示馆藏精品
 function museumSwitchTab(tab) {
     var relics = document.getElementById('museumTabRelics');
     var shop = document.getElementById('museumTabShop');
+    var about = document.getElementById('museumTabAbout');
     if (!relics || !shop) return;
     if (tab === 'shop') {
         relics.classList.remove('show');
         shop.classList.add('show');
-    } else {
-        // home / relics / exhibit / guide / about → 均显示馆藏精品
+        if (about) about.classList.remove('show');
+    } else if (tab === 'about') {
         shop.classList.remove('show');
+        relics.classList.remove('show');
+        if (about) about.classList.add('show');
+        // 离开商城时清空搜索结果，恢复商品网格
+        var result = document.getElementById('museumSearchResult');
+        var grid = document.getElementById('museumShopGrid');
+        if (result) { result.innerHTML = ''; result.style.display = 'none'; }
+        if (grid) { grid.style.display = 'grid'; }
+        var input = document.getElementById('museumSearchInput');
+        if (input) input.value = '';
+    } else {
+        // home / relics / exhibit / guide → 均显示馆藏精品
+        shop.classList.remove('show');
+        if (about) about.classList.remove('show');
         relics.classList.add('show');
         // 离开商城时清空搜索结果，恢复商品网格
         var result = document.getElementById('museumSearchResult');
@@ -6011,6 +6581,11 @@ function museumSearch() {
     if (si) si.addEventListener('keydown', function(e){ if (e.key === 'Enter') museumSearch(); });
 })();
 
+// 收货地址（点击输入框后逐字自动填入的内容）
+var MUSEUM_ADDR = '归泽市密咎区福溪水库';
+var museumAddrFilling = false;
+var museumAddrDone = false;
+
 // 购买流程：弹窗
 function museumOpenBuy() {
     var mask = document.getElementById('museumBuyMask');
@@ -6022,6 +6597,11 @@ function museumOpenBuy() {
     if (name) name.value = '';
     if (phone) phone.value = '';
     if (addr) addr.value = '';
+    // 重置地址自动填入状态
+    museumAddrFilling = false;
+    museumAddrDone = false;
+    var confirmBtn = document.getElementById('museumBuyConfirm');
+    if (confirmBtn) confirmBtn.disabled = true;
     mask.classList.add('show');
 }
 
@@ -6030,40 +6610,51 @@ function museumCloseBuy() {
     if (mask) mask.classList.remove('show');
 }
 
-// 确认购买 → 关闭弹窗 → 地址自动填入动画 → 第一災 血災 → 飞灰 → 回 #home
-function museumConfirmBuy() {
-    museumCloseBuy();
-    // 启动地址自动填入动画
-    var overlay = document.getElementById('museumAddrOverlay');
-    var textEl = document.getElementById('museumAddrText');
-    if (!overlay || !textEl) return;
-    textEl.innerHTML = '';
-    overlay.classList.add('show');
-
-    var addr = '归泽市密咎区福溪水库';
+// 点击收货地址输入框 → 逐字自动填入（一个字一个字打进去）
+function museumAutoFillAddr() {
+    var addrInput = document.getElementById('museumBuyAddr');
+    if (!addrInput || museumAddrFilling || museumAddrDone) return;
+    museumAddrFilling = true;
+    addrInput.value = '';
     var i = 0;
     var typeInterval = setInterval(function(){
-        if (i >= addr.length) {
+        if (i >= MUSEUM_ADDR.length) {
             clearInterval(typeInterval);
-            // 1秒后触发第一災 血災
-            museumTimers.push(setTimeout(museumTriggerDisaster, 1000));
+            museumAddrFilling = false;
+            museumAddrDone = true;
+            var confirmBtn = document.getElementById('museumBuyConfirm');
+            if (confirmBtn) confirmBtn.disabled = false;
             return;
         }
-        var span = document.createElement('span');
-        span.className = 'museum-addr-char';
-        span.textContent = addr[i];
-        textEl.appendChild(span);
+        addrInput.value += MUSEUM_ADDR[i];
         i++;
     }, 280);
     museumTimers.push(typeInterval);
 }
 
+// 确认购买 → 地址填完后 → 第一災 血災 → 飞灰 → 回 #home
+function museumConfirmBuy() {
+    var addrInput = document.getElementById('museumBuyAddr');
+    // 地址尚未填完：红色闪烁提示并自动开始逐字填入
+    if (!addrInput || addrInput.value !== MUSEUM_ADDR) {
+        if (addrInput) {
+            addrInput.focus();
+            addrInput.style.borderColor = '#b8000f';
+            addrInput.style.boxShadow = '0 0 4px rgba(184,0,15,0.4)';
+            setTimeout(function(){
+                addrInput.style.borderColor = '';
+                addrInput.style.boxShadow = '';
+            }, 1200);
+        }
+        museumAutoFillAddr();
+        return;
+    }
+    museumCloseBuy();
+    museumTriggerDisaster();
+}
+
 // 第一災 血災 效果
 function museumTriggerDisaster() {
-    // 隐藏地址层
-    var addrOverlay = document.getElementById('museumAddrOverlay');
-    if (addrOverlay) addrOverlay.classList.remove('show');
-
     // 显示灾难层
     var overlay = document.getElementById('museumDisasterOverlay');
     var textEl = document.getElementById('museumDisasterText');
@@ -6098,8 +6689,10 @@ function museumTriggerDisaster() {
 (function(){
     var confirmBtn = document.getElementById('museumBuyConfirm');
     var cancelBtn = document.getElementById('museumBuyCancel');
+    var addrInput = document.getElementById('museumBuyAddr');
     if (confirmBtn) confirmBtn.addEventListener('click', museumConfirmBuy);
     if (cancelBtn) cancelBtn.addEventListener('click', museumCloseBuy);
+    if (addrInput) addrInput.addEventListener('click', museumAutoFillAddr);
 })();
 
 // 离开博物馆页时清理残留状态，避免计时器继续在隐藏页执行
@@ -6108,8 +6701,12 @@ window.addEventListener('hashchange', function(){
         museumClearAllTimers();
         var buyMask = document.getElementById('museumBuyMask');
         if (buyMask) buyMask.classList.remove('show');
-        var addrOverlay = document.getElementById('museumAddrOverlay');
-        if (addrOverlay) addrOverlay.classList.remove('show');
+        var addrInput = document.getElementById('museumBuyAddr');
+        if (addrInput) addrInput.value = '';
+        museumAddrFilling = false;
+        museumAddrDone = false;
+        var confirmBtn = document.getElementById('museumBuyConfirm');
+        if (confirmBtn) confirmBtn.disabled = true;
         var disasterOverlay = document.getElementById('museumDisasterOverlay');
         if (disasterOverlay) disasterOverlay.classList.remove('show');
         var disasterText = document.getElementById('museumDisasterText');
@@ -6118,8 +6715,6 @@ window.addEventListener('hashchange', function(){
             disasterText.style.opacity = '';
             disasterText.style.animation = '';
         }
-        var addrText = document.getElementById('museumAddrText');
-        if (addrText) addrText.innerHTML = '';
         // 恢复商城默认状态
         var result = document.getElementById('museumSearchResult');
         var grid = document.getElementById('museumShopGrid');
@@ -6129,10 +6724,12 @@ window.addEventListener('hashchange', function(){
         if (input) input.value = '';
         var relics = document.getElementById('museumTabRelics');
         var shop = document.getElementById('museumTabShop');
+        var about = document.getElementById('museumTabAbout');
         if (relics && shop) {
             shop.classList.remove('show');
             relics.classList.add('show');
         }
+        if (about) about.classList.remove('show');
         document.querySelectorAll('#page-museum .museum-navbar li a').forEach(function(a){
             a.classList.remove('active');
         });
@@ -6140,6 +6737,195 @@ window.addEventListener('hashchange', function(){
         if (homeLink) homeLink.classList.add('active');
     }
 });
+
+// 归泽市公安局 日期显示
+function updatePoliceDate() {
+    var el = document.getElementById('policeDate');
+    if (!el) return;
+    var now = new Date();
+    var days = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+    el.textContent = now.getFullYear() + '年' +
+        String(now.getMonth() + 1).padStart(2, '0') + '月' +
+        String(now.getDate()).padStart(2, '0') + '日 ' +
+        days[now.getDay()];
+}
+updatePoliceDate();
+
+/* ============================================================
+   宝贝回家 · 恐怖互动（悬停单行 + 停留10秒触发全页诅咒）
+   ============================================================ */
+(function() {
+    var pagePolice = document.getElementById('page-police');
+    var babyHome = document.querySelector('.police-baby-home');
+    if (!pagePolice || !babyHome) return;
+    var table = babyHome.querySelector('.police-baby-table');
+    if (!table) return;
+
+    var cursedMode = false;
+    var curseTimer = null;
+
+    // 死亡与祭祀相关生僻字池
+    var deathChars = ['殛','殍','殣','殓','殗','殒','殁','殪','殭','殃','殂','殇','殚','殢','魑','魅','魍','魉','魈','魇','醢','刳','剐','剜','磔','缢','枭','祀','祷','祓','醮','魄','骸','血','祭','鬼','疠','疫'];
+
+    // 各失踪儿童对应的恐怖内容（刺猬特征）
+    var cursedData = {
+        '林小雨': { missDate: '2009年6月14日', feature: '全身浮现灰白色圆点，圆点中心长出硬化尖刺' },
+        '王梓涵': { missDate: '2009年8月2日', feature: '皮肤灰白，遍体尖刺，夜半发出尖锐啼哭般叫声' },
+        '陈语嫣': { missDate: '2009年10月19日', feature: '背部密生灰白硬刺，蜷缩时形同一只大刺猬' },
+        '李梦琪': { missDate: '2010年3月8日', feature: '周身覆满灰白细刺，刺间渗出暗红血水' },
+        '赵若曦': { missDate: '2010年5月22日', feature: '灰白尖刺遍布全身，与下水道内发现的刺猬尸体特征一致' }
+    };
+
+    // 收集每一行及其单元格（缓存原始文本）
+    var rows = [];
+    var trs = table.querySelectorAll('tr');
+    trs.forEach(function(tr) {
+        var tds = tr.querySelectorAll('td');
+        if (tds.length < 7) return;
+        var name = tds[1].textContent.trim();
+        var data = cursedData[name];
+        if (!data) return;
+        var cells = {
+            name: tds[1], gender: tds[2], birth: tds[3],
+            miss: tds[4], place: tds[5], feature: tds[6]
+        };
+        Object.keys(cells).forEach(function(k){ cells[k].dataset.orig = cells[k].textContent; });
+        rows.push({ cells: cells, data: data });
+    });
+
+    function curseCell(td) { td.classList.add('police-cursed-cell'); }
+    function clearCell(td) { td.classList.remove('police-cursed-cell'); }
+
+    // 将一行替换为恐怖内容
+    function applyRowCurse(row) {
+        row.cells.name.textContent = '为什么';
+        row.cells.gender.textContent = '男';
+        row.cells.birth.textContent = row.data.missDate;
+        row.cells.miss.textContent = '七月十五日';
+        row.cells.place.textContent = '妈妈我好痛';
+        row.cells.feature.textContent = row.data.feature;
+        ['name','gender','birth','miss','place','feature'].forEach(function(k){ curseCell(row.cells[k]); });
+    }
+
+    // 恢复一行
+    function restoreRow(row) {
+        ['name','gender','birth','miss','place','feature'].forEach(function(k){
+            row.cells[k].textContent = row.cells[k].dataset.orig;
+            clearCell(row.cells[k]);
+        });
+    }
+
+    function curseAllRows() { rows.forEach(applyRowCurse); }
+    function restoreAllRows() { rows.forEach(restoreRow); }
+
+    // 每个单元格的独立变换规则（鼠标经过哪个格子只变哪个格子）
+    var cellTransform = {
+        name: function(row) { return '为什么'; },
+        gender: function(row) { return '男'; },
+        birth: function(row) { return row.data.missDate; },
+        miss: function(row) { return '七月十五日'; },
+        place: function(row) { return '妈妈我好痛'; },
+        feature: function(row) { return row.data.feature; }
+    };
+
+    // 单元格级悬停互动
+    rows.forEach(function(row) {
+        ['name','gender','birth','miss','place','feature'].forEach(function(k){
+            var td = row.cells[k];
+            td.addEventListener('mouseenter', function() {
+                if (!cursedMode) {
+                    td.textContent = cellTransform[k](row);
+                    curseCell(td);
+                }
+            });
+            td.addEventListener('mouseleave', function() {
+                if (!cursedMode) {
+                    td.textContent = td.dataset.orig;
+                    clearCell(td);
+                }
+            });
+        });
+    });
+
+    // 文本节点遍历（跳过 script/style 与已诅咒的单元格）
+    function walkTextNodes(root, fn) {
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+            acceptNode: function(node) {
+                if (!node.nodeValue || node.nodeValue.trim() === '') return NodeFilter.FILTER_REJECT;
+                var p = node.parentNode;
+                if (p && (p.tagName === 'SCRIPT' || p.tagName === 'STYLE')) return NodeFilter.FILTER_REJECT;
+                var el = node.parentNode;
+                while (el && el !== root) {
+                    if (el.classList && el.classList.contains('police-cursed-cell')) return NodeFilter.FILTER_REJECT;
+                    el = el.parentNode;
+                }
+                return NodeFilter.FILTER_ACCEPT;
+            }
+        });
+        var nodes = [];
+        var n;
+        while (n = walker.nextNode()) nodes.push(n);
+        nodes.forEach(fn);
+    }
+
+    // 把正常文字替换为死亡祭祀相关生僻字
+    function deathifyText(text) {
+        if (!text || text.trim().length < 1) return text;
+        return text.split('').map(function(ch){
+            if (ch === ' ' || ch === '\n' || ch === '\t' || ch === '\r') return ch;
+            return deathChars[Math.floor(Math.random() * deathChars.length)];
+        }).join('');
+    }
+
+    var deathOrigMap = new Map();
+
+    // 进入全页诅咒模式：表格全部变异 + 页面文字生僻字化 + 血腥配色
+    function enterPoliceCurse() {
+        if (cursedMode) return;
+        cursedMode = true;
+        pagePolice.classList.add('police-cursed');
+        curseAllRows();
+        walkTextNodes(pagePolice, function(node) {
+            if (!deathOrigMap.has(node)) deathOrigMap.set(node, node.nodeValue);
+            node.nodeValue = deathifyText(node.nodeValue);
+        });
+    }
+
+    // 退出诅咒模式：恢复全部内容与配色
+    function exitPoliceCurse() {
+        if (!cursedMode) return;
+        cursedMode = false;
+        pagePolice.classList.remove('police-cursed');
+        restoreAllRows();
+        walkTextNodes(pagePolice, function(node) {
+            if (deathOrigMap.has(node)) {
+                node.nodeValue = deathOrigMap.get(node);
+            }
+        });
+        deathOrigMap.clear();
+    }
+
+    // 鼠标停留在"宝贝回家"板块超过 10 秒 → 触发全页诅咒
+    babyHome.addEventListener('mouseenter', function() {
+        if (cursedMode) return;
+        clearTimeout(curseTimer);
+        curseTimer = setTimeout(enterPoliceCurse, 10000);
+    });
+    babyHome.addEventListener('mouseleave', function() {
+        clearTimeout(curseTimer);
+        curseTimer = null;
+        exitPoliceCurse();
+    });
+
+    // 离开页面时清理（刷新页面自然恢复，不做持久化）
+    window.addEventListener('hashchange', function() {
+        if (window.location.hash !== '#police') {
+            clearTimeout(curseTimer);
+            curseTimer = null;
+            exitPoliceCurse();
+        }
+    });
+})();
 
 /* ============================================================
    归泽市图书馆 JS
@@ -6247,6 +7033,22 @@ function checkPlague1Unlock() {
 // 每次 hashchange 都检查（这样从博物馆购买回来后刷新图书馆书籍页能看到解锁）
 window.addEventListener('hashchange', checkPlague1Unlock);
 checkPlague1Unlock();
+
+// 检查第一災解锁状态，在归泽日报隐藏页显示第二条档案（2010年刺猬尸体案）
+function checkDailyHedgehogUnlock() {
+    var unlocked = false;
+    try {
+        unlocked = sessionStorage.getItem('museum_blood_disaster_unlocked') === '1';
+    } catch (e) {}
+    var art = document.getElementById('dailyHedgehogArticle');
+    if (art) art.style.display = unlocked ? 'block' : 'none';
+    var countEl = document.getElementById('dailyArchiveCount');
+    var updEl = document.getElementById('dailyArchiveUpdate');
+    if (countEl) countEl.textContent = unlocked ? '2' : '1';
+    if (updEl) updEl.textContent = unlocked ? '2010年8月' : '2003年8月';
+}
+window.addEventListener('hashchange', checkDailyHedgehogUnlock);
+checkDailyHedgehogUnlock();
 </script>
 
 </body>
