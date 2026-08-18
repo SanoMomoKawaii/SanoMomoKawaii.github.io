@@ -5684,7 +5684,7 @@ body.dark-mode #page-daily .login-status {
             <div class="col-left">
                 <div class="section-title">◇ 本市要闻</div>
 
-                <div class="article">
+                <div class="article" id="dailyHedgehogLostNews" style="display:none;">
                     <h3><a href="javascript:void(0)">市博物馆<strong>元代刺猬塑像</strong>遗失 警方介入调查</a></h3>
                     <div class="byline">本报记者 赵明 / 2026年8月16日</div>
                     <p>昨日，市博物馆在例行文物清点中发现，馆藏一件<strong>元代刺猬塑像</strong>不翼而飞。该塑像为元代归泽乡出土的祭祀用陶塑，是研究元代地方民俗的重要实物资料。目前警方已介入调查，博物馆已加强安保措施，并对进出库房人员进行逐一排查。市博物馆表示，如有市民发现线索请及时与公安机关联系。</p>
@@ -8892,7 +8892,7 @@ checkPlague2Unlock();
                 '<div class="hop-staff-card">' +
                     '<div class="hop-name">张悦轩</div>' +
                     '<div class="hop-meta">科室：护理部 · 职称：主管护师<br>简介：归泽市第三人民医院护理部主管护师，长期从事临床护理与患者心理援助工作，参与多项公益心理辅导活动。</div>' +
-                    '<div class="hop-meta">联系方式：16978956325<br>微博号：<b>zhangyuexuan19</b> <a href="#weibo-user" class="hop-link">查看微博主页 →</a></div>' +
+                    '<div class="hop-meta">联系方式：16978956325<br>微博号：<b>zhangyuexuan19</b></div>' +
                 '</div>';
         } else {
             result.innerHTML = '<div class="hop-empty">未找到相关人才，请确认姓名或联系方式是否正确。</div>';
@@ -9089,6 +9089,9 @@ checkPlague2Unlock();
                 list.insertBefore(el, list.firstChild);
             }
         }
+        // 归泽日报普通页：博物馆"元代刺猬塑像"遗失新闻（两个举报均成功后出现）
+        var lost = document.getElementById('dailyHedgehogLostNews');
+        if (lost) lost.style.display = solved ? 'block' : 'none';
     }
     window.addEventListener('hashchange', checkSolved);
     checkSolved();
