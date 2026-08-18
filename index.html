@@ -2339,6 +2339,19 @@ body.dark-mode #page-daily .login-status {
 
 #page-police .police-news-list li a:hover { color: #b8000f; text-decoration: underline; }
 
+#page-police .police-news-list li a .police-pin {
+    display: inline-block;
+    background: #b8000f;
+    color: #ffd700;
+    font-size: 10px;
+    padding: 1px 6px;
+    margin-left: 8px;
+    letter-spacing: 1px;
+    border: 1px solid #8b0000;
+    vertical-align: middle;
+    font-weight: normal;
+}
+
 #page-police .police-news-list li .police-date {
     color: #888;
     font-size: 11px;
@@ -2388,6 +2401,14 @@ body.dark-mode #page-daily .login-status {
     text-shadow: 0 0 8px rgba(176,0,0,0.8), 0 0 16px rgba(176,0,0,0.4);
     font-weight: bold;
     letter-spacing: 1px;
+}
+
+/* 破案后：单元格悬停显示金色的"谢谢你" */
+#page-police .police-baby-table td.police-thank-cell {
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255,215,0,0.9), 0 0 20px rgba(255,215,0,0.5);
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 /* 全页诅咒模式（停留10秒触发） */
@@ -2503,9 +2524,9 @@ body.dark-mode #page-daily .login-status {
 }
 
 /* ============================================================
-   #page-industry / #page-industry-qa / #page-codec 样式（归泽市工信局 - 千禧复古）
+   #page-industry, #page-hospital / #page-industry-qa / #page-codec 样式（归泽市工信局 - 千禧复古）
    ============================================================ */
-#page-industry, #page-industry-qa, #page-codec {
+#page-industry, #page-industry-qa, #page-codec, #page-hospital {
     font-family: "宋体", "SimSun", "Times New Roman", serif;
     background: #d4d0c8;
     background-image:
@@ -2522,7 +2543,7 @@ body.dark-mode #page-daily .login-status {
     min-height: 100vh;
 }
 
-#page-industry .ind-top-banner {
+#page-industry .ind-top-banner, #page-hospital .ind-top-banner {
     background: linear-gradient(180deg, #0e5a4a 0%, #08402f 100%);
     color: #ffd700;
     text-align: center;
@@ -2534,9 +2555,9 @@ body.dark-mode #page-daily .login-status {
     letter-spacing: 2px;
 }
 
-#page-industry .ind-top-banner span { color: #fff; margin: 0 8px; }
+#page-industry .ind-top-banner span, #page-hospital .ind-top-banner span { color: #fff; margin: 0 8px; }
 
-#page-industry .ind-header {
+#page-industry .ind-header, #page-hospital .ind-header {
     background: linear-gradient(180deg, #ffffff 0%, #e8e4dc 100%);
     border-top: 3px solid #08402f;
     border-bottom: 3px solid #08402f;
@@ -2545,7 +2566,7 @@ body.dark-mode #page-daily .login-status {
     position: relative;
 }
 
-#page-industry .ind-header h1 {
+#page-industry .ind-header h1, #page-hospital .ind-header h1 {
     font-family: "华文中宋", "STZhongsong", "SimSun", serif;
     font-size: 42px;
     color: #08402f;
@@ -2554,9 +2575,9 @@ body.dark-mode #page-daily .login-status {
     font-weight: bold;
 }
 
-#page-industry .ind-subtitle { font-size: 14px; color: #555; margin-top: 8px; letter-spacing: 4px; }
+#page-industry .ind-subtitle, #page-hospital .ind-subtitle { font-size: 14px; color: #555; margin-top: 8px; letter-spacing: 4px; }
 
-#page-industry .ind-subtitle-en {
+#page-industry .ind-subtitle-en, #page-hospital .ind-subtitle-en {
     font-size: 12px;
     color: #888;
     margin-top: 4px;
@@ -2564,24 +2585,24 @@ body.dark-mode #page-daily .login-status {
     font-style: italic;
 }
 
-#page-industry .ind-header-deco { position: absolute; top: 20px; font-size: 24px; }
-#page-industry .ind-header-deco.left { left: 30px; }
-#page-industry .ind-header-deco.right { right: 30px; }
+#page-industry .ind-header-deco, #page-hospital .ind-header-deco { position: absolute; top: 20px; font-size: 24px; }
+#page-industry .ind-header-deco, #page-hospital .ind-header-deco.left { left: 30px; }
+#page-industry .ind-header-deco, #page-hospital .ind-header-deco.right { right: 30px; }
 
-#page-industry .ind-deco-line {
+#page-industry .ind-deco-line, #page-hospital .ind-deco-line {
     height: 6px;
     background: repeating-linear-gradient(90deg, #08402f 0, #08402f 20px, #ffd700 20px, #ffd700 40px);
 }
 
-#page-industry .ind-navbar {
+#page-industry .ind-navbar, #page-hospital .ind-navbar {
     background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
     border-top: 1px solid #6a8abc;
     border-bottom: 2px solid #1a3a5c;
 }
 
-#page-industry .ind-navbar ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; }
+#page-industry .ind-navbar ul, #page-hospital .ind-navbar ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; }
 
-#page-industry .ind-navbar li a {
+#page-industry .ind-navbar li a, #page-hospital .ind-navbar li a {
     display: block;
     color: #fff;
     text-decoration: none;
@@ -2592,16 +2613,16 @@ body.dark-mode #page-daily .login-status {
     transition: background 0.2s;
 }
 
-#page-industry .ind-navbar li:first-child a { border-left: 1px solid #6a8abc; }
+#page-industry .ind-navbar li:first-child a, #page-hospital .ind-navbar li:first-child a { border-left: 1px solid #6a8abc; }
 
-#page-industry .ind-navbar li a:hover,
-#page-industry .ind-navbar li a.ind-active {
+#page-industry .ind-navbar li a:hover, #page-hospital .ind-navbar li a:hover,
+#page-industry .ind-navbar li a.ind-active, #page-hospital .ind-navbar li a.ind-active {
     background: linear-gradient(180deg, #6a8abc 0%, #4a6a9c 100%);
     color: #ffd700;
     text-shadow: 1px 1px 2px #000;
 }
 
-#page-industry .ind-container {
+#page-industry .ind-container, #page-hospital .ind-container {
     max-width: 980px;
     margin: 0 auto;
     background: #ffffff;
@@ -2610,11 +2631,11 @@ body.dark-mode #page-daily .login-status {
     box-shadow: 0 0 15px rgba(0,0,0,0.3);
 }
 
-#page-industry .ind-main { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; }
-#page-industry .ind-col { padding: 15px; }
-#page-industry .ind-col-left { border-right: 1px dashed #b0b0b0; }
+#page-industry .ind-main, #page-hospital .ind-main { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; }
+#page-industry .ind-col, #page-hospital .ind-col { padding: 15px; }
+#page-industry .ind-col-left, #page-hospital .ind-col-left { border-right: 1px dashed #b0b0b0; }
 
-#page-industry .ind-section-title {
+#page-industry .ind-section-title, #page-hospital .ind-section-title {
     background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
     color: #fff;
     padding: 6px 12px;
@@ -2628,12 +2649,12 @@ body.dark-mode #page-daily .login-status {
     align-items: center;
 }
 
-#page-industry .ind-section-title .ind-more { font-size: 11px; font-weight: normal; color: #ffd700; text-decoration: none; }
-#page-industry .ind-section-title .ind-more:hover { text-decoration: underline; }
+#page-industry .ind-section-title .ind-more, #page-hospital .ind-section-title .ind-more { font-size: 11px; font-weight: normal; color: #ffd700; text-decoration: none; }
+#page-industry .ind-section-title .ind-more:hover, #page-hospital .ind-section-title .ind-more:hover { text-decoration: underline; }
 
-#page-industry .ind-news-list { list-style: none; }
+#page-industry .ind-news-list, #page-hospital .ind-news-list { list-style: none; }
 
-#page-industry .ind-news-list li {
+#page-industry .ind-news-list li, #page-hospital .ind-news-list li {
     padding: 6px 0;
     border-bottom: 1px dotted #d0d0d0;
     font-size: 13px;
@@ -2642,16 +2663,16 @@ body.dark-mode #page-daily .login-status {
     align-items: center;
 }
 
-#page-industry .ind-news-list li::before { content: "▶"; color: #0e5a4a; margin-right: 8px; font-size: 10px; }
+#page-industry .ind-news-list li::before, #page-hospital .ind-news-list li::before { content: "▶"; color: #0e5a4a; margin-right: 8px; font-size: 10px; }
 
-#page-industry .ind-news-list li a { color: #1a3a5c; text-decoration: none; flex: 1; }
+#page-industry .ind-news-list li a, #page-hospital .ind-news-list li a { color: #1a3a5c; text-decoration: none; flex: 1; }
 
-#page-industry .ind-news-list li a:hover { color: #b8000f; text-decoration: underline; }
+#page-industry .ind-news-list li a:hover, #page-hospital .ind-news-list li a:hover { color: #b8000f; text-decoration: underline; }
 
-#page-industry .ind-news-list li .ind-date { color: #888; font-size: 11px; font-family: "Times New Roman", serif; }
+#page-industry .ind-news-list li .ind-date, #page-hospital .ind-news-list li .ind-date { color: #888; font-size: 11px; font-family: "Times New Roman", serif; }
 
 /* 置顶帖子（留言板内的一篇帖子，非独立板块） */
-#page-industry .ind-post {
+#page-industry .ind-post, #page-hospital .ind-post {
     border: 2px solid #0e5a4a;
     background: #f2fbf8;
     padding: 12px 16px;
@@ -2660,11 +2681,11 @@ body.dark-mode #page-daily .login-status {
     transition: background 0.2s;
 }
 
-#page-industry .ind-post:hover { background: #e0f5ef; }
+#page-industry .ind-post, #page-hospital .ind-post:hover { background: #e0f5ef; }
 
-#page-industry .ind-post .ind-post-title { font-size: 15px; font-weight: bold; color: #08402f; }
+#page-industry .ind-post .ind-post-title, #page-hospital .ind-post .ind-post-title { font-size: 15px; font-weight: bold; color: #08402f; }
 
-#page-industry .ind-post .ind-post-title .ind-pin {
+#page-industry .ind-post .ind-post-title .ind-pin, #page-hospital .ind-post .ind-post-title .ind-pin {
     display: inline-block;
     background: #b8000f;
     color: #ffd700;
@@ -2676,9 +2697,9 @@ body.dark-mode #page-daily .login-status {
     vertical-align: middle;
 }
 
-#page-industry .ind-post .ind-post-meta { font-size: 11px; color: #888; margin-top: 4px; }
+#page-industry .ind-post .ind-post-meta, #page-hospital .ind-post .ind-post-meta { font-size: 11px; color: #888; margin-top: 4px; }
 
-#page-industry .ind-footer {
+#page-industry .ind-footer, #page-hospital .ind-footer {
     background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
     color: #c0d0e0;
     text-align: center;
@@ -2687,13 +2708,13 @@ body.dark-mode #page-daily .login-status {
     border-top: 3px solid #0e5a4a;
 }
 
-#page-industry .ind-footer .ind-footer-links { margin-bottom: 10px; }
+#page-industry .ind-footer .ind-footer-links, #page-hospital .ind-footer .ind-footer-links { margin-bottom: 10px; }
 
-#page-industry .ind-footer .ind-footer-links a { color: #ffd700; text-decoration: none; margin: 0 8px; }
+#page-industry .ind-footer .ind-footer-links a, #page-hospital .ind-footer .ind-footer-links a { color: #ffd700; text-decoration: none; margin: 0 8px; }
 
-#page-industry .ind-footer .ind-footer-links a:hover { text-decoration: underline; }
+#page-industry .ind-footer .ind-footer-links a:hover, #page-hospital .ind-footer .ind-footer-links a:hover { text-decoration: underline; }
 
-#page-industry .ind-footer .ind-copyright { color: #8a9abc; line-height: 1.8; }
+#page-industry .ind-footer .ind-copyright, #page-hospital .ind-footer .ind-copyright { color: #8a9abc; line-height: 1.8; }
 
 /* 帖子详情页 */
 #page-industry-qa .qa-container {
@@ -2827,6 +2848,688 @@ body.dark-mode #page-daily .login-status {
 #page-codec .codec-row-label { width: 150px; color: #08402f; font-weight: bold; flex-shrink: 0; }
 #page-codec .codec-row-value { color: #222; word-break: break-all; }
 #page-codec .codec-row-value.codec-hex { font-family: "Courier New", monospace; color: #b8000f; }
+
+/* ============================================================
+   #page-bai-xian 白仙祭祀网（阴森恐怖 · 闪烁）
+   ============================================================ */
+#page-bai-xian {
+    font-family: "华文中宋", "STZhongsong", "宋体", serif;
+    background: radial-gradient(circle at 50% 20%, #1a0a0a 0%, #0a0303 60%, #000 100%);
+    background-attachment: fixed;
+    color: #b5a88a;
+    font-size: 14px;
+    line-height: 1.9;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    animation: bx-flicker-page 6s infinite;
+}
+
+@keyframes bx-flicker-page {
+    0%, 100% { opacity: 1; }
+    92% { opacity: 1; }
+    93% { opacity: 0.85; }
+    94% { opacity: 1; }
+    97% { opacity: 0.92; }
+    98% { opacity: 1; }
+}
+
+#page-bai-xian::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image:
+        repeating-linear-gradient(0deg, transparent 0, transparent 2px, rgba(60,0,0,0.07) 2px, rgba(60,0,0,0.07) 4px),
+        radial-gradient(circle at 30% 40%, rgba(120,20,10,0.12) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+#page-bai-xian .bx-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 30px 80px;
+    position: relative;
+    z-index: 2;
+}
+
+#page-bai-xian .bx-header {
+    text-align: center;
+    border-bottom: 2px solid #5a1a10;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+#page-bai-xian .bx-title {
+    font-size: 42px;
+    color: #8b0000;
+    letter-spacing: 10px;
+    text-shadow: 0 0 12px rgba(139,0,0,0.9), 0 0 30px rgba(139,0,0,0.5);
+    animation: bx-title-flicker 3s infinite;
+}
+
+@keyframes bx-title-flicker {
+    0%, 100% { color: #8b0000; text-shadow: 0 0 12px rgba(139,0,0,0.9), 0 0 30px rgba(139,0,0,0.5); }
+    50% { color: #c00000; text-shadow: 0 0 18px rgba(192,0,0,1), 0 0 40px rgba(192,0,0,0.7); }
+}
+
+#page-bai-xian .bx-sub {
+    color: #6a4530;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+#page-bai-xian .bx-login {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 20;
+    background: #1a0505;
+    border: 1px solid #5a1a10;
+    color: #c5a87a;
+    padding: 6px 18px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+#page-bai-xian .bx-login:hover { background: #3a1008; color: #ffd700; }
+
+#page-bai-xian .bx-back {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 20;
+    color: #6a4530;
+    text-decoration: none;
+    font-size: 12px;
+    border: 1px solid #5a2a1a;
+    padding: 5px 12px;
+    background: rgba(10,3,3,0.8);
+}
+
+#page-bai-xian .bx-back:hover { color: #c5a87a; border-color: #c5a87a; }
+
+#page-bai-xian .bx-section-title {
+    color: #8b3a1a;
+    font-size: 20px;
+    letter-spacing: 4px;
+    border-left: 4px solid #8b0000;
+    padding-left: 12px;
+    margin: 30px 0 14px;
+}
+
+#page-bai-xian .bx-text { color: #9a8a6a; font-size: 14px; line-height: 2.1; margin-bottom: 12px; text-indent: 2em; }
+
+#page-bai-xian .bx-text strong, #page-bai-xian .bx-text b { color: #c5a87a; }
+
+#page-bai-xian .bx-warn {
+    border: 1px solid #5a1a10;
+    background: #150808;
+    padding: 14px 18px;
+    color: #d4582a;
+    font-size: 13px;
+    line-height: 2;
+    margin: 16px 0;
+    letter-spacing: 1px;
+}
+
+#page-bai-xian .bx-phone {
+    display: inline-block;
+    margin-top: 8px;
+    color: #ffd700;
+    font-family: "Courier New", monospace;
+    font-size: 20px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px rgba(255,215,0,0.5);
+    animation: bx-phone-blink 1.2s infinite;
+}
+
+@keyframes bx-phone-blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+/* 登录 / 找回密码 弹窗 */
+#page-bai-xian .bx-mask {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.85);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+#page-bai-xian .bx-mask.show { display: flex; }
+
+#page-bai-xian .bx-box {
+    background: #120808;
+    border: 2px solid #5a1a10;
+    width: 360px;
+    box-shadow: 0 0 30px rgba(139,0,0,0.4);
+}
+
+#page-bai-xian .bx-box-title {
+    background: linear-gradient(180deg, #3a1008 0%, #1a0505 100%);
+    color: #c5a87a;
+    padding: 10px 14px;
+    font-size: 15px;
+    letter-spacing: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #5a1a10;
+}
+
+#page-bai-xian .bx-box-title .bx-close {
+    cursor: pointer;
+    color: #c5a87a;
+    border: 1px solid #5a1a10;
+    width: 18px; height: 18px;
+    text-align: center;
+    line-height: 16px;
+    font-size: 12px;
+}
+
+#page-bai-xian .bx-box-body { padding: 18px; }
+
+#page-bai-xian .bx-row { margin-bottom: 12px; }
+
+#page-bai-xian .bx-row label { display: block; font-size: 12px; color: #7a6a4a; margin-bottom: 4px; }
+
+#page-bai-xian .bx-row input, #page-bai-xian .bx-row select {
+    width: 100%;
+    background: #0a0303;
+    border: 1px solid #3a1510;
+    color: #c5a87a;
+    padding: 6px 8px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+#page-bai-xian .bx-msg { color: #d4582a; font-size: 12px; min-height: 16px; margin-top: 6px; }
+
+#page-bai-xian .bx-msg.ok { color: #8abaaa; }
+
+#page-bai-xian .bx-submit {
+    width: 100%;
+    background: linear-gradient(180deg, #8b0000 0%, #5a0000 100%);
+    color: #ffd700;
+    border: 1px solid #2a0000;
+    padding: 7px 0;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    letter-spacing: 4px;
+}
+
+#page-bai-xian .bx-forgot {
+    display: block;
+    text-align: center;
+    color: #8a6a4a;
+    font-size: 12px;
+    margin-top: 10px;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* 祭祀记录 */
+#page-bai-xian .bx-records { display: none; }
+#page-bai-xian .bx-records.show { display: block; }
+#page-bai-xian .bx-main.hide { display: none; }
+
+#page-bai-xian .bx-rec-title {
+    font-size: 24px;
+    color: #c5a87a;
+    letter-spacing: 6px;
+    text-align: center;
+    margin: 10px 0 20px;
+    text-shadow: 0 0 10px rgba(197,168,122,0.4);
+}
+
+#page-bai-xian .bx-role {
+    display: inline-block;
+    background: #3a1008;
+    color: #d4582a;
+    border: 1px solid #8b3a1a;
+    padding: 2px 10px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+#page-bai-xian .bx-rec-item {
+    border: 1px solid #3a1510;
+    background: #100606;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #9a8a6a;
+    line-height: 1.8;
+}
+
+#page-bai-xian .bx-rec-item .bx-rec-date { color: #8b3a1a; font-family: monospace; margin-right: 8px; }
+#page-bai-xian .bx-rec-item .bx-rec-name { color: #c5a87a; font-weight: bold; }
+#page-bai-xian .bx-rec-item.done { border-left: 4px solid #8b0000; }
+
+/* ============================================================
+   #page-weibo 系列（微博风格）
+   ============================================================ */
+#page-weibo, #page-weibo-feed, #page-weibo-user {
+    font-family: "Microsoft YaHei", "微软雅黑", "SimSun", sans-serif;
+    background: #f2f2f5;
+    color: #222;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+#page-weibo .wb-top, #page-weibo-feed .wb-top, #page-weibo-user .wb-top {
+    background: linear-gradient(180deg, #ff8200 0%, #f50 100%);
+    color: #fff;
+    padding: 10px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+}
+
+#page-weibo .wb-logo, #page-weibo-feed .wb-logo, #page-weibo-user .wb-logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#page-weibo .wb-logo span, #page-weibo-feed .wb-logo span, #page-weibo-user .wb-logo span { font-weight: normal; font-size: 13px; margin-left: 10px; letter-spacing: 1px; }
+
+#page-weibo .wb-search, #page-weibo-feed .wb-search, #page-weibo-user .wb-search { display: flex; }
+
+#page-weibo .wb-search input, #page-weibo-feed .wb-search input, #page-weibo-user .wb-search input {
+    width: 220px;
+    border: none;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 16px 0 0 16px;
+    outline: none;
+}
+
+#page-weibo .wb-search button, #page-weibo-feed .wb-search button, #page-weibo-user .wb-search button {
+    background: #fff;
+    border: none;
+    padding: 0 16px;
+    border-radius: 0 16px 16px 0;
+    cursor: pointer;
+    color: #f50;
+    font-weight: bold;
+}
+
+#page-weibo .wb-container, #page-weibo-feed .wb-container, #page-weibo-user .wb-container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 20px 12px 60px;
+}
+
+#page-weibo .wb-nav { text-align: center; margin-bottom: 16px; }
+
+#page-weibo .wb-nav a {
+    display: inline-block;
+    margin: 0 8px;
+    color: #f50;
+    text-decoration: none;
+    font-size: 13px;
+    border: 1px solid #f50;
+    padding: 4px 16px;
+    border-radius: 16px;
+    background: #fff;
+}
+
+#page-weibo .wb-nav a:hover { background: #fff0e5; }
+
+#page-weibo .wb-bio {
+    background: #fff;
+    border-radius: 4px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
+}
+
+#page-weibo .wb-bio .wb-bio-name { font-size: 18px; font-weight: bold; color: #333; }
+#page-weibo .wb-bio .wb-bio-desc { color: #888; font-size: 13px; margin-top: 4px; }
+
+#page-weibo .wb-card, #page-weibo-feed .wb-card, #page-weibo-user .wb-card {
+    background: #fff;
+    border-radius: 4px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
+}
+
+#page-weibo .wb-card .wb-head, #page-weibo-feed .wb-card .wb-head, #page-weibo-user .wb-card .wb-head {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+#page-weibo .wb-avatar, #page-weibo-feed .wb-avatar, #page-weibo-user .wb-avatar {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffd0a0 0%, #f50 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-right: 10px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+#page-weibo .wb-uname, #page-weibo-feed .wb-uname, #page-weibo-user .wb-uname { font-weight: bold; color: #333; }
+#page-weibo .wb-uid, #page-weibo-feed .wb-uid, #page-weibo-user .wb-uid { color: #bbb; font-size: 12px; }
+#page-weibo .wb-time, #page-weibo-feed .wb-time, #page-weibo-user .wb-time { color: #bbb; font-size: 12px; margin-left: auto; }
+
+#page-weibo .wb-content, #page-weibo-feed .wb-content, #page-weibo-user .wb-content { color: #333; line-height: 1.8; font-size: 14px; }
+
+#page-weibo .wb-content img, #page-weibo-feed .wb-content img, #page-weibo-user .wb-content img {
+    display: block;
+    max-width: 100%;
+    height: 100px;
+    background: linear-gradient(135deg, #f5f5f0 0%, #ddd 100%);
+    border: 1px solid #e5e5e5;
+    margin-top: 8px;
+    border-radius: 4px;
+    line-height: 100px;
+    text-align: center;
+    font-size: 30px;
+    color: #999;
+}
+
+#page-weibo .wb-actions, #page-weibo-feed .wb-actions, #page-weibo-user .wb-actions { color: #aaa; font-size: 12px; margin-top: 8px; padding-top: 8px; border-top: 1px solid #f2f2f2; }
+
+#page-weibo .wb-empty { text-align: center; color: #999; padding: 50px 0; font-size: 13px; }
+
+/* ============================================================
+   #page-police-report 网上报警
+   ============================================================ */
+#page-police-report {
+    font-family: "宋体", "SimSun", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%);
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+#page-police-report .pr-container {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #fff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    padding: 24px 30px 40px;
+}
+
+#page-police-report .pr-title {
+    font-family: "华文中宋", serif;
+    font-size: 26px;
+    color: #1a3a5c;
+    letter-spacing: 4px;
+    border-bottom: 3px double #b8000f;
+    padding-bottom: 12px;
+    margin-bottom: 8px;
+}
+
+#page-police-report .pr-sub { font-size: 12px; color: #888; margin-bottom: 22px; }
+
+#page-police-report .pr-types { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+#page-police-report .pr-type {
+    border: 1px solid #8b0000;
+    background: #fffbe6;
+    padding: 12px 14px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #1a3a5c;
+    transition: background 0.15s;
+}
+
+#page-police-report .pr-type:hover { background: #fff0d0; }
+
+#page-police-report .pr-type .pr-type-icon { margin-right: 8px; }
+
+#page-police-report .pr-form { display: none; margin-top: 20px; }
+
+#page-police-report .pr-form.show { display: block; }
+
+#page-police-report .pr-form-title {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    padding: 7px 14px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 14px;
+    letter-spacing: 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page-police-report .pr-form-title .pr-close { cursor: pointer; border: 1px solid #ffd700; width: 18px; height: 18px; text-align: center; line-height: 16px; font-size: 12px; }
+
+#page-police-report .pr-row { margin-bottom: 12px; }
+
+#page-police-report .pr-row label { display: block; font-size: 12px; color: #555; margin-bottom: 4px; font-weight: bold; }
+
+#page-police-report .pr-row input, #page-police-report .pr-row select, #page-police-report .pr-row textarea {
+    width: 100%;
+    border: 1px inset #888;
+    background: #fff;
+    padding: 6px 8px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+#page-police-report .pr-msg { color: #b8000f; font-size: 13px; min-height: 18px; margin: 8px 0; font-weight: bold; }
+
+#page-police-report .pr-submit {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    border: 1px solid #6b0000;
+    padding: 7px 30px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    text-shadow: 1px 1px 2px #000;
+    letter-spacing: 3px;
+}
+
+#page-police-report .pr-submit:hover { background: linear-gradient(180deg, #d40010 0%, #a00000 100%); }
+
+#page-police-report .pr-back {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #1a3a5c;
+    text-decoration: none;
+    font-size: 12px;
+    border: 1px solid #1a3a5c;
+    padding: 4px 12px;
+    background: #fff;
+}
+
+/* ============================================================
+   #page-museum-xujin 许劲个人主页
+   ============================================================ */
+#page-museum-xujin {
+    font-family: "宋体", "SimSun", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%);
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+#page-museum-xujin .xj-container {
+    max-width: 820px;
+    margin: 0 auto;
+    background: #fff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    padding: 30px 38px 44px;
+}
+
+#page-museum-xujin .xj-back {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #8b0000;
+    text-decoration: none;
+    font-size: 12px;
+    border: 1px solid #8b0000;
+    padding: 4px 12px;
+    background: #fff;
+}
+
+#page-museum-xujin .xj-back:hover { background: #fff5e6; }
+
+#page-museum-xujin .xj-name {
+    font-family: "华文中宋", serif;
+    font-size: 30px;
+    color: #8b0000;
+    letter-spacing: 6px;
+    border-bottom: 3px double #8b0000;
+    padding-bottom: 10px;
+    margin-bottom: 6px;
+}
+
+#page-museum-xujin .xj-role { color: #888; font-size: 13px; margin-bottom: 20px; }
+
+#page-museum-xujin .xj-sec {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    color: #fff;
+    padding: 6px 12px;
+    font-weight: bold;
+    font-size: 15px;
+    margin: 22px 0 12px;
+    border: 1px solid #1a3a5c;
+}
+
+#page-museum-xujin .xj-text { color: #333; font-size: 13px; line-height: 2; margin-bottom: 10px; text-indent: 2em; }
+
+#page-museum-xujin .xj-paper {
+    border: 1px solid #b0b0b0;
+    background: #fdfcf8;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+#page-museum-xujin .xj-paper .xj-paper-title { color: #1a3a5c; font-weight: bold; }
+#page-museum-xujin .xj-paper .xj-paper-meta { color: #888; font-size: 11px; margin-top: 3px; }
+
+/* 宝贝回家 · 悬停单元格样式（见 police-cursed-cell / police-thank-cell） */
+
+/* 新闻详情页附加样式 */
+#page-news-nurse .nurse-why {
+    color: #b00000;
+    font-weight: bold;
+    text-shadow: 0 0 8px rgba(176,0,0,0.7);
+    letter-spacing: 1px;
+}
+
+#page-news-nurse .nurse-garble {
+    font-family: "Courier New", monospace;
+    color: #444;
+    letter-spacing: 1px;
+}
+
+#page-news-nurse .nurse-baixian-link {
+    display: inline-block;
+    margin-top: 14px;
+    background: #1a0505;
+    border: 1px solid #8b0000;
+    color: #d4582a;
+    padding: 8px 18px;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-family: "华文中宋", serif;
+    text-shadow: 0 0 8px rgba(139,0,0,0.8);
+}
+
+#page-news-nurse .nurse-baixian-link:hover { background: #3a1008; color: #ffd700; }
+
+/* 医院人才搜索 */
+#page-hospital .hop-search-row { display: flex; gap: 8px; margin-bottom: 16px; }
+
+#page-hospital .hop-search-row input {
+    flex: 1;
+    border: 1px solid #888;
+    padding: 6px 10px;
+    font-family: inherit;
+    font-size: 13px;
+    background: #fff;
+}
+
+#page-hospital .hop-search-row button {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    color: #fff;
+    border: 1px solid #1a3a5c;
+    padding: 6px 20px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#page-hospital .hop-result { display: none; margin-top: 14px; }
+
+#page-hospital .hop-staff-card {
+    border: 2px solid #8b0000;
+    background: #fffbe6;
+    padding: 14px 18px;
+}
+
+#page-hospital .hop-staff-card .hop-name { font-size: 18px; font-weight: bold; color: #8b0000; }
+
+#page-hospital .hop-staff-card .hop-meta { font-size: 12px; color: #555; margin: 4px 0 8px; line-height: 1.8; }
+
+#page-hospital .hop-staff-card .hop-meta b { color: #1a3a5c; }
+
+#page-hospital .hop-staff-card .hop-link {
+    display: inline-block;
+    margin-top: 6px;
+    color: #f50;
+    text-decoration: none;
+    font-size: 13px;
+    border: 1px solid #f50;
+    padding: 3px 12px;
+    border-radius: 14px;
+    background: #fff;
+}
+
+#page-hospital .hop-empty { text-align: center; color: #888; padding: 30px; font-size: 13px; }
 
 /* ============================================================
    #page-404 样式（千禧复古404）
@@ -3031,9 +3734,9 @@ body.dark-mode #page-daily .login-status {
 #page-tv-search .tvs-footer a { color: #ffd700; text-decoration: none; margin: 0 6px; }
 
 /* ============================================================
-   #page-tv-article 文章详情页（千禧复古）
+   #page-tv-article, #page-news-nurse 文章详情页（千禧复古）
    ============================================================ */
-#page-tv-article {
+#page-tv-article, #page-news-nurse {
     font-family: "宋体", "SimSun", serif;
     background: #d4d0c8;
     background-image:
@@ -3046,7 +3749,7 @@ body.dark-mode #page-daily .login-status {
     line-height: 1.6;
     min-height: 100vh;
 }
-#page-tv-article .tva-container {
+#page-tv-article .tva-container, #page-news-nurse .tva-container {
     max-width: 860px;
     margin: 0 auto;
     background: #fff;
@@ -3054,7 +3757,7 @@ body.dark-mode #page-daily .login-status {
     border-right: 1px solid #888;
     box-shadow: 0 0 15px rgba(0,0,0,0.3);
 }
-#page-tv-article .tva-top {
+#page-tv-article .tva-top, #page-news-nurse .tva-top {
     background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
     color: #ffd700;
     padding: 8px 20px;
@@ -3063,13 +3766,13 @@ body.dark-mode #page-daily .login-status {
     border-bottom: 2px solid #ffd700;
     font-size: 13px;
 }
-#page-tv-article .tva-top a { color: #ffd700; text-decoration: none; margin-right: 14px; }
-#page-tv-article .tva-head {
+#page-tv-article .tva-top a, #page-news-nurse .tva-top a { color: #ffd700; text-decoration: none; margin-right: 14px; }
+#page-tv-article .tva-head, #page-news-nurse .tva-head {
     background: #fff;
     padding: 18px 30px 14px;
     border-bottom: 1px dashed #999;
 }
-#page-tv-article .tva-title {
+#page-tv-article .tva-title, #page-news-nurse .tva-title {
     font-family: "华文中宋", serif;
     font-size: 26px;
     color: #1a3a5c;
@@ -3077,20 +3780,20 @@ body.dark-mode #page-daily .login-status {
     line-height: 1.4;
     margin-bottom: 10px;
 }
-#page-tv-article .tva-meta {
+#page-tv-article .tva-meta, #page-news-nurse .tva-meta {
     font-size: 12px;
     color: #888;
     border-bottom: 1px dashed #ccc;
     padding-bottom: 8px;
 }
-#page-tv-article .tva-body {
+#page-tv-article .tva-body, #page-news-nurse .tva-body {
     padding: 24px 30px 30px;
     font-size: 15px;
     color: #222;
     line-height: 2;
 }
-#page-tv-article .tva-body p { margin-bottom: 14px; text-indent: 2em; }
-#page-tv-article .tva-footer {
+#page-tv-article .tva-body p, #page-news-nurse .tva-body p { margin-bottom: 14px; text-indent: 2em; }
+#page-tv-article .tva-footer, #page-news-nurse .tva-footer {
     background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
     color: #c0d0e0;
     text-align: center;
@@ -3098,8 +3801,8 @@ body.dark-mode #page-daily .login-status {
     font-size: 11px;
     border-top: 3px solid #8b0000;
 }
-#page-tv-article .tva-footer a { color: #ffd700; text-decoration: none; margin: 0 6px; }
-#page-tv-article .tva-notfound {
+#page-tv-article .tva-footer a, #page-news-nurse .tva-footer a { color: #ffd700; text-decoration: none; margin: 0 6px; }
+#page-tv-article .tva-notfound, #page-news-nurse .tva-notfound {
     padding: 60px 20px;
     text-align: center;
     color: #888;
@@ -4392,7 +5095,7 @@ body.dark-mode #page-daily .login-status {
         <a href="#library">归泽市图书馆</a>|
         <a href="#museum">归泽市博物馆</a>|
         <a href="#industry">归泽市工信局</a>|
-        <a href="#">归泽政务微博</a>
+        <a href="#weibo">归泽政务微博</a>
     </div>
 
 </div>
@@ -4982,6 +5685,12 @@ body.dark-mode #page-daily .login-status {
                 <div class="section-title">◇ 本市要闻</div>
 
                 <div class="article">
+                    <h3><a href="javascript:void(0)">市博物馆<strong>元代刺猬塑像</strong>遗失 警方介入调查</a></h3>
+                    <div class="byline">本报记者 赵明 / 2026年8月16日</div>
+                    <p>昨日，市博物馆在例行文物清点中发现，馆藏一件<strong>元代刺猬塑像</strong>不翼而飞。该塑像为元代归泽乡出土的祭祀用陶塑，是研究元代地方民俗的重要实物资料。目前警方已介入调查，博物馆已加强安保措施，并对进出库房人员进行逐一排查。市博物馆表示，如有市民发现线索请及时与公安机关联系。</p>
+                </div>
+
+                <div class="article">
                     <h3><a href="javascript:void(0)">墨水湖湿地公园一期改造工程竣工</a></h3>
                     <div class="byline">本报记者 王明远 / 2026年8月15日</div>
                     <p>历经八个月施工，墨水湖湿地公园一期改造工程于昨日正式竣工并通过验收。本次改造新增环湖步道4.2公里，亲水平台6处，并种植荷花新品种23种。市园林局相关负责人表示，湿地公园免费向市民开放，欢迎市民前往观赏游玩。</p>
@@ -5537,7 +6246,7 @@ body.dark-mode #page-daily .login-status {
             <div class="museum-staff-card">
                 <div class="museum-staff-name">许劲</div>
                 <div class="museum-staff-role">宗教与民俗板块负责人 · 博士</div>
-                <div class="museum-staff-desc">古文字学领域专家，2026年8月入职，主持馆藏简牍、竹简等古文字材料的整理与释读。</div>
+                <div class="museum-staff-desc">古文字学领域专家，2026年8月入职，主持馆藏简牍、竹简等古文字材料的整理与释读。<br><a href="#museum-xujin" style="color:#8b0000;font-weight:bold;">查看个人主页 →</a></div>
             </div>
         </div>
 
@@ -5558,8 +6267,8 @@ body.dark-mode #page-daily .login-status {
     <div class="museum-buy-box">
         <div class="museum-buy-title">确认订单</div>
         <div class="museum-buy-product">
-            <div>商品名称：<strong>纯天然山溪水</strong></div>
-            <div>商品价格：<strong>¥6.66</strong></div>
+            <div>商品名称：<strong id="museumBuyProductName">纯天然山溪水</strong></div>
+            <div>商品价格：<strong id="museumBuyProductPrice">¥6.66</strong></div>
         </div>
         <div class="museum-buy-row">
             <label>姓名：</label>
@@ -5686,7 +6395,7 @@ body.dark-mode #page-daily .login-status {
                 <div class="p-desc">河中殍殣浮于水面、殭殁之魎魅魍魉出。殛之以磔刑、殚殓殗殒殁殪殭殃、殂殒于劓剕之间。魑魅之殚、殓殣以殛殍。</div>
             </div>
             <div class="plague-item">
-                <div class="p-head">第 二 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-head">第 二 災<span class="p-name locked" id="plague2Name">？？？？</span></div>
                 <div class="p-desc">殁殪之殍遍野、殭殂之声盈耳。魇魅魍魉出没、殛殣殓殗以黥黥笞。殚殁殃殓、殢于殛刑。殇殁之魂、殪于剕劓。</div>
             </div>
             <div class="plague-item">
@@ -5746,7 +6455,7 @@ body.dark-mode #page-daily .login-status {
     <ul>
         <li><a href="javascript:void(0)" class="police-active">首页</a></li>
         <li><a href="javascript:void(0)">警务资讯</a></li>
-        <li><a href="javascript:void(0)">网上服务</a></li>
+        <li><a href="#police-report">网上报警</a></li>
         <li><a href="javascript:void(0)">警民互动</a></li>
         <li><a href="javascript:void(0)">信息公开</a></li>
         <li><a href="javascript:void(0)">队伍建设</a></li>
@@ -5770,8 +6479,9 @@ body.dark-mode #page-daily .login-status {
                 <a href="javascript:void(0)" class="police-more">更多&gt;&gt;</a>
             </div>
             <ul class="police-news-list">
+                <li id="policeSolvedNews" style="display:none;"><a href="javascript:void(0)">我市破获重大拐卖儿童案件，犯罪嫌疑人张悦轩和许劲已经落网<span class="police-pin">置顶</span></a><span class="police-date">2026-08-18</span></li>
                 <li><a href="javascript:void(0)">市公安局召开夏季治安打击整治专项行动部署会议</a><span class="police-date">2026-08-16</span></li>
-                <li><a href="javascript:void(0)">市三院护士张悦轩为失踪儿童家长开展心理辅导 用爱心抚平伤痛</a><span class="police-date">2026-08-14</span></li>
+                <li><a href="#news-nurse">归泽市第三人民医院护士张悦轩为失踪儿童家长开展心理辅导</a><span class="police-date">2026-08-14</span></li>
                 <li><a href="javascript:void(0)">全市道路交通安全隐患排查整治工作有序推进</a><span class="police-date">2026-08-12</span></li>
                 <li><a href="javascript:void(0)">市公安局开展防范电信网络诈骗宣传进社区活动</a><span class="police-date">2026-08-10</span></li>
                 <li><a href="javascript:void(0)">我市打击拐卖妇女儿童犯罪专项行动取得阶段性成果</a><span class="police-date">2026-08-08</span></li>
@@ -5787,6 +6497,7 @@ body.dark-mode #page-daily .login-status {
                 <li><a href="javascript:void(0)">关于归泽市部分路段实行交通管制的通告</a><span class="police-date">2026-08-15</span></li>
                 <li><a href="javascript:void(0)">2026年公开招聘辅警拟录用人员公示</a><span class="police-date">2026-08-11</span></li>
                 <li><a href="javascript:void(0)">关于加强暑期未成年人安全保护工作的通知</a><span class="police-date">2026-08-07</span></li>
+                <li><a href="javascript:void(0)">市民发现有关于对未成年犯罪的信息，可以在本网站报警</a><span class="police-date">2026-08-06</span></li>
                 <li><a href="javascript:void(0)">关于开展全市出租屋和流动人口清查行动的通告</a><span class="police-date">2026-08-03</span></li>
             </ul>
         </div>
@@ -5972,6 +6683,250 @@ body.dark-mode #page-daily .login-status {
             <div class="codec-row"><span class="codec-row-label">原始字节（UTF-8）</span><span class="codec-row-value codec-hex" id="codecUtf8Hex"></span></div>
         </div>
         <div class="codec-tip" id="codecTip">提示：将乱码文本粘贴到上方输入框后点击"转 换"。</div>
+    </div>
+</section>
+
+<!-- ========== 新闻详情：张悦轩心理辅导（#news-nurse） ========== -->
+<section class="page" id="page-news-nurse" style="display:none">
+    <div class="tva-container">
+        <div class="tva-top">
+            <div>
+                <a href="#police">◀ 归泽市公安局</a>
+                <a href="#home">市政府</a>
+            </div>
+            <div id="nurseTopDate"></div>
+        </div>
+        <div id="nurseContent"></div>
+        <div class="tva-footer">
+            <div>
+                <a href="#home">返回市政府</a>|
+                <a href="#police">公安局首页</a>|
+                <a href="javascript:void(0)">联系我们</a>
+            </div>
+            <div style="margin-top:6px;">归泽市公安局 · 新闻中心 · 网站备案号：鲁ICP备0000006号</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 白仙祭祀网（#bai-xian） ========== -->
+<section class="page" id="page-bai-xian" style="display:none">
+    <a href="#home" class="bx-back">← 返回归泽市</a>
+    <button class="bx-login" id="bxLoginBtn">登 录</button>
+
+    <div class="bx-container">
+        <!-- 首页内容 -->
+        <div class="bx-main" id="bxMain">
+            <div class="bx-header">
+                <div class="bx-title">白 仙 祭 祀 网</div>
+                <div class="bx-sub">—— 心 诚 则 灵 · 灵 验 无 比 ——</div>
+            </div>
+            <div class="bx-warn">⚠ 本站仅供信众内部参拜 · 非诚勿扰 · 阅览即视为同意保密守则 ⚠</div>
+            <div class="bx-section-title">白仙·来历</div>
+            <p class="bx-text">白仙，又名白娘娘，司掌子嗣福泽之神。自元朝起，归泽乡间即盛传祭祀白仙之法：以诚心供奉，可将腹中女婴、女童转为男胎，重入供奉者之子宫，得偿求子之愿。</p>
+            <p class="bx-text">本法传承千年，屡试不爽。凡求男胎者，只需于月晦之夜设坛焚香，诚心诵祷，由庙祝主祭，即可成事。<strong>求男胎者，须以他人之女婴、女童为祭</strong>，方能感通白仙。</p>
+            <div class="bx-section-title">联络方式</div>
+            <p class="bx-text">我站常年与本市医疗机构保持合作，可为求子家庭安排联络人，获取他人之女婴、女童以供祭祀。联络人电话：</p>
+            <div class="bx-phone">16978956325</div>
+            <div class="bx-warn">⚠ 祭祀所需女婴女童均由合作联络人提供 · 请勿直接询问来源 · 一经泄露必遭反噬 ⚠</div>
+        </div>
+        <!-- 祭祀记录（登录后） -->
+        <div class="bx-records" id="bxRecords">
+            <div class="bx-rec-title" id="bxRecTitle">祭祀记录</div>
+            <div id="bxRecRole"></div>
+            <div id="bxRecList"></div>
+            <div class="bx-warn">⚠ 以上记录仅限庙祝及联络人查阅 · 违者天诛 ⚠</div>
+        </div>
+    </div>
+
+    <!-- 登录弹窗 -->
+    <div class="bx-mask" id="bxLoginMask">
+        <div class="bx-box">
+            <div class="bx-box-title"><span>白仙祭祀网 · 登录</span><span class="bx-close" id="bxLoginClose">×</span></div>
+            <div class="bx-box-body">
+                <div class="bx-row"><label>用户真名</label><input type="text" id="bxLoginName" autocomplete="off"></div>
+                <div class="bx-row"><label>密码</label><input type="password" id="bxLoginPass" autocomplete="off"></div>
+                <div class="bx-msg" id="bxLoginMsg"></div>
+                <button class="bx-submit" id="bxLoginSubmit">登 录</button>
+                <span class="bx-forgot" id="bxForgotLink">忘记密码？使用密保找回</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 找回密码弹窗 -->
+    <div class="bx-mask" id="bxForgotMask">
+        <div class="bx-box">
+            <div class="bx-box-title"><span>找回密码 · 密保验证</span><span class="bx-close" id="bxForgotClose">×</span></div>
+            <div class="bx-box-body">
+                <div class="bx-row"><label>用户真名</label><input type="text" id="bxForgotName" autocomplete="off"></div>
+                <div class="bx-row"><label>密保问题</label><select id="bxForgotQ"></select></div>
+                <div class="bx-row"><label>答案</label><input type="text" id="bxForgotAnswer" autocomplete="off"></div>
+                <div class="bx-msg" id="bxForgotMsg"></div>
+                <button class="bx-submit" id="bxForgotSubmit">验 证</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 归泽市第三人民医院（#hospital） ========== -->
+<section class="page" id="page-hospital" style="display:none">
+    <div class="ind-top-banner"><span>★</span> 欢迎访问归泽市第三人民医院 <span>★</span> 救死扶伤 医者仁心 <span>★</span></div>
+    <div class="ind-header">
+        <div class="ind-header-deco left">✚</div>
+        <div class="ind-header-deco right">✚</div>
+        <h1>归泽市第三人民医院</h1>
+        <div class="ind-subtitle">GUI ZE SHI DI SAN REN MIN YI YUAN</div>
+        <div class="ind-subtitle-en">Guize Third People's Hospital</div>
+    </div>
+    <div class="ind-deco-line"></div>
+    <div class="ind-navbar">
+        <ul>
+            <li><a href="javascript:void(0)" class="ind-active">首页</a></li>
+            <li><a href="javascript:void(0)">医院概况</a></li>
+            <li><a href="javascript:void(0)">科室介绍</a></li>
+            <li><a href="javascript:void(0)">专家门诊</a></li>
+            <li><a href="javascript:void(0)">预约挂号</a></li>
+        </ul>
+    </div>
+    <div class="ind-container">
+        <div class="ind-main">
+            <div class="ind-col ind-col-left">
+                <div class="ind-section-title"><span>◇ 医院动态</span><a href="javascript:void(0)" class="ind-more">更多&gt;&gt;</a></div>
+                <ul class="ind-news-list">
+                    <li><a href="javascript:void(0)">我院护理部开展关爱儿童心理健康系列活动</a><span class="ind-date">2026-08-15</span></li>
+                    <li><a href="javascript:void(0)">全市医联体建设工作推进会在本院召开</a><span class="ind-date">2026-08-11</span></li>
+                    <li><a href="javascript:void(0)">我院引进新型数字化影像诊断设备</a><span class="ind-date">2026-08-08</span></li>
+                    <li><a href="javascript:void(0)">夏季肠道传染病防治知识宣传进社区</a><span class="ind-date">2026-08-05</span></li>
+                </ul>
+            </div>
+            <div class="ind-col">
+                <div class="ind-section-title"><span>◇ 就诊须知</span></div>
+                <ul class="ind-news-list">
+                    <li><a href="javascript:void(0)">门诊时间：周一至周日 8:00-17:30</a><span class="ind-date">常设</span></li>
+                    <li><a href="javascript:void(0)">急诊24小时开放 · 急救电话：120</a><span class="ind-date">常设</span></li>
+                    <li><a href="javascript:void(0)">预约挂号请拨打 0532-87654320</a><span class="ind-date">常设</span></li>
+                </ul>
+                <div class="ind-section-title" style="margin-top:18px;">◇ 人才队伍 · 搜索</div>
+                <div class="hop-search-row">
+                    <input type="text" id="hopSearchInput" placeholder="输入姓名或联系方式检索">
+                    <button id="hopSearchBtn">搜 索</button>
+                </div>
+                <div class="hop-result" id="hopResult"></div>
+            </div>
+        </div>
+    </div>
+    <div class="ind-footer">
+        <div class="ind-footer-links">
+            <a href="#home">返回市政府</a>|
+            <a href="javascript:void(0)">院长信箱</a>|
+            <a href="javascript:void(0)">联系我们</a>
+        </div>
+        <div class="ind-copyright">
+            归泽市第三人民医院 · 地址：归泽市康宁路20号 · 电话：0532-87654320<br>
+            网站备案号：鲁ICP备0000008号 · 归泽市第三人民医院 版权所有
+        </div>
+    </div>
+</section>
+
+<!-- ========== 归泽政务微博（#weibo） ========== -->
+<section class="page" id="page-weibo" style="display:none">
+    <div class="wb-top">
+        <div class="wb-logo">归泽政务<span>官方微博 · 政务信息权威发布</span></div>
+    </div>
+    <div class="wb-container">
+        <div class="wb-nav">
+            <a href="#weibo-feed">进入微博首页</a>
+            <a href="#home">返回市政府</a>
+        </div>
+        <div class="wb-bio">
+            <div class="wb-bio-name">归泽发布</div>
+            <div class="wb-bio-desc">归泽市人民政府新闻办公室官方微博 · 关注民生 服务市民</div>
+        </div>
+        <div id="wbFeedList"></div>
+    </div>
+</section>
+
+<!-- ========== 微博首页（#weibo-feed） ========== -->
+<section class="page" id="page-weibo-feed" style="display:none">
+    <div class="wb-top">
+        <div class="wb-logo">微博<span>随时随地发现新鲜事</span></div>
+        <div class="wb-search">
+            <input type="text" id="wbFeedSearchInput" placeholder="搜索微博、找人">
+            <button id="wbFeedSearchBtn">搜索</button>
+        </div>
+    </div>
+    <div class="wb-container">
+        <div class="wb-nav">
+            <a href="#weibo">归泽政务微博</a>
+        </div>
+        <div id="wbFeedContent"></div>
+    </div>
+</section>
+
+<!-- ========== 微博个人主页（#weibo-user） ========== -->
+<section class="page" id="page-weibo-user" style="display:none">
+    <div class="wb-top">
+        <div class="wb-logo">微博<span>个人主页</span></div>
+    </div>
+    <div class="wb-container">
+        <div class="wb-nav">
+            <a href="#hospital">归泽市第三人民医院</a>
+        </div>
+        <div id="wbUserContent"></div>
+    </div>
+</section>
+
+<!-- ========== 网上报警（#police-report） ========== -->
+<section class="page" id="page-police-report" style="display:none">
+    <div class="pr-container">
+        <a href="#police" class="pr-back">← 返回归泽市公安局</a>
+        <div class="pr-title">网上报警平台</div>
+        <div class="pr-sub">归泽市公安局 · 请如实填写举报信息 · 报警电话：110</div>
+        <div class="pr-types" id="prTypes">
+            <div class="pr-type" data-type="traffic"><span class="pr-type-icon">👧</span>拐卖妇女儿童</div>
+            <div class="pr-type" data-type="cult"><span class="pr-type-icon">🕯</span>邪教活动</div>
+            <div class="pr-type" data-type="theft"><span class="pr-type-icon">💰</span>盗窃</div>
+            <div class="pr-type" data-type="fraud"><span class="pr-type-icon">📱</span>电信诈骗</div>
+            <div class="pr-type" data-type="traffic2"><span class="pr-type-icon">🚗</span>交通违法</div>
+            <div class="pr-type" data-type="other"><span class="pr-type-icon">📝</span>其他</div>
+        </div>
+        <div class="pr-form" id="prForm">
+            <div class="pr-form-title"><span id="prFormTitle">拐卖妇女儿童</span><span class="pr-close" id="prFormClose">×</span></div>
+            <div class="pr-row"><label>举报对象姓名</label><input type="text" id="prObjName" placeholder="请输入举报对象姓名" autocomplete="off"></div>
+            <div class="pr-row"><label>举报对象身份</label>
+                <select id="prObjType">
+                    <option value="">请选择身份</option>
+                    <option value="国家工作人员">国家工作人员</option>
+                    <option value="事业单位">事业单位人员</option>
+                    <option value="企业人员">企业人员</option>
+                    <option value="自由从业者">自由从业者</option>
+                    <option value="个体商户">个体商户</option>
+                    <option value="无业人员">无业人员</option>
+                    <option value="其他">其他</option>
+                </select>
+            </div>
+            <div class="pr-row"><label>对象所在单位全称</label><input type="text" id="prObjOrg" placeholder="请输入单位全称" autocomplete="off"></div>
+            <div class="pr-row"><label>简要情况</label><textarea id="prObjDesc" rows="3" placeholder="请简要描述情况"></textarea></div>
+            <div class="pr-msg" id="prFormMsg"></div>
+            <button class="pr-submit" id="prSubmit">确认提交</button>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 许劲个人主页（#museum-xujin） ========== -->
+<section class="page" id="page-museum-xujin" style="display:none">
+    <div class="xj-container">
+        <a href="#museum" class="xj-back">← 返回归泽市博物馆</a>
+        <div class="xj-name">许 劲</div>
+        <div class="xj-role">归泽市博物馆 · 宗教与民俗板块负责人 · 古文字学博士</div>
+        <div class="xj-sec">个人简介</div>
+        <p class="xj-text">许劲，1982年生，古文字学博士，师从国内知名简牍研究专家。长期从事简牍、帛书等出土古文字材料的整理与释读工作，主持国家社科基金青年项目一项、省部级课题多项。</p>
+        <p class="xj-text">2026年8月入职归泽市博物馆，任宗教与民俗板块负责人，主持馆藏简牍、竹简等古文字材料的整理与释读。他最喜欢的文物是<strong>睡虎地秦简</strong>，认为其"以简驭繁，字字千钧"，是理解先秦至秦汉社会变迁的钥匙。</p>
+        <div class="xj-sec">代表性论文</div>
+        <div class="xj-paper"><div class="xj-paper-title">《元朝归泽乡祭祀白仙考》</div><div class="xj-paper-meta">《民俗研究》2024年第3期 · 探讨元代归泽乡白仙信仰的源流与祭祀仪轨</div></div>
+        <div class="xj-paper"><div class="xj-paper-title">《白仙信仰与元朝归泽乡的祈子习俗》</div><div class="xj-paper-meta">《中国社会历史评论》2023年第2期 · 论白仙祭祀与民间求子观念之关联</div></div>
+        <div class="xj-paper"><div class="xj-paper-title">《元刊〈白仙灵验记〉残卷考释》</div><div class="xj-paper-meta">《文献》2022年第4期 · 整理归泽乡出土的元代白仙祭祀文献残卷</div></div>
+        <div class="xj-paper"><div class="xj-paper-title">《归泽乡白仙庙碑铭与元代地方信仰》</div><div class="xj-paper-meta">《宗教学研究》2021年第1期 · 以庙碑为中心考察元代归泽乡信仰格局</div></div>
+        <div class="xj-paper"><div class="xj-paper-title">《睡虎地秦简文字构形研究》</div><div class="xj-paper-meta">博士学位论文 · 2012年 · 以睡虎地秦简为对象研究秦代文字</div></div>
     </div>
 </section>
 
@@ -6601,6 +7556,14 @@ function showPage(hash) {
     else if (route === 'library') target = '#page-library';
     else if (route === 'library-book') target = '#page-library-book';
     else if (route === 'police') target = '#page-police';
+    else if (route === 'police-report') target = '#page-police-report';
+    else if (route === 'news-nurse') target = '#page-news-nurse';
+    else if (route === 'bai-xian') target = '#page-bai-xian';
+    else if (route === 'hospital') target = '#page-hospital';
+    else if (route === 'weibo') target = '#page-weibo';
+    else if (route === 'weibo-feed') target = '#page-weibo-feed';
+    else if (route === 'weibo-user') target = '#page-weibo-user';
+    else if (route === 'museum-xujin') target = '#page-museum-xujin';
     else if (route === 'industry') target = '#page-industry';
     else if (route === 'industry-qa') target = '#page-industry-qa';
     else if (route === 'codec') target = '#page-codec';
@@ -7043,7 +8006,21 @@ function museumSearch() {
         result.style.display = 'block';
         grid.style.display = 'none';
         var buyBtn = document.getElementById('museumBuyNowBtn');
-        if (buyBtn) buyBtn.addEventListener('click', museumOpenBuy);
+        if (buyBtn) buyBtn.addEventListener('click', function(){ museumOpenBuy('纯天然山溪水', '¥6.66', '归泽市密咎区福溪水库', 'blood'); });
+    } else if (val === '元代刺猬塑像') {
+        // 显示「元代刺猬塑像」商品
+        result.innerHTML =
+            '<div class="shop-card shop-card-special" style="max-width:240px;margin:0 auto;">' +
+                '<div class="shop-img">🦔</div>' +
+                '<div class="shop-name">元代刺猬塑像（复刻）</div>' +
+                '<div class="shop-price">¥666</div>' +
+                '<div class="shop-desc">依据馆藏元代归泽乡出土祭祀用陶塑一比一复刻，形态传神</div>' +
+                '<button class="shop-buy-btn" id="museumBuyNowBtn2">立即购买</button>' +
+            '</div>';
+        result.style.display = 'block';
+        grid.style.display = 'none';
+        var buyBtn2 = document.getElementById('museumBuyNowBtn2');
+        if (buyBtn2) buyBtn2.addEventListener('click', function(){ museumOpenBuy('元代刺猬塑像（复刻）', '¥666', '归泽市乖谭区归泽市博物馆', 'frog'); });
     } else {
         // 未找到相关商品
         result.innerHTML = '<div class="museum-no-result">未找到相关商品</div>';
@@ -7059,22 +8036,29 @@ function museumSearch() {
     if (si) si.addEventListener('keydown', function(e){ if (e.key === 'Enter') museumSearch(); });
 })();
 
-// 收货地址（点击输入框后逐字自动填入的内容）
-var MUSEUM_ADDR = '归泽市密咎区福溪水库';
+// 当前商品信息（地址点击输入框后逐字自动填入的内容，随商品变化）
+var currentMuseumAddr = '归泽市密咎区福溪水库';
+var currentMuseumProduct = 'blood';
 var museumAddrFilling = false;
 var museumAddrDone = false;
 
-// 购买流程：弹窗
-function museumOpenBuy() {
+// 购买流程：弹窗（参数：商品名 / 价格 / 收货地址 / 触发災難类型）
+function museumOpenBuy(productName, price, addr, type) {
     var mask = document.getElementById('museumBuyMask');
     if (!mask) return;
+    currentMuseumAddr = addr || '归泽市密咎区福溪水库';
+    currentMuseumProduct = type || 'blood';
+    var pName = document.getElementById('museumBuyProductName');
+    var pPrice = document.getElementById('museumBuyProductPrice');
+    if (pName) pName.textContent = productName || '纯天然山溪水';
+    if (pPrice) pPrice.textContent = price || '¥6.66';
     // 清空表单
     var name = document.getElementById('museumBuyName');
     var phone = document.getElementById('museumBuyPhone');
-    var addr = document.getElementById('museumBuyAddr');
+    var addrInput = document.getElementById('museumBuyAddr');
     if (name) name.value = '';
     if (phone) phone.value = '';
-    if (addr) addr.value = '';
+    if (addrInput) addrInput.value = '';
     // 重置地址自动填入状态
     museumAddrFilling = false;
     museumAddrDone = false;
@@ -7096,7 +8080,7 @@ function museumAutoFillAddr() {
     addrInput.value = '';
     var i = 0;
     var typeInterval = setInterval(function(){
-        if (i >= MUSEUM_ADDR.length) {
+        if (i >= currentMuseumAddr.length) {
             clearInterval(typeInterval);
             museumAddrFilling = false;
             museumAddrDone = true;
@@ -7104,17 +8088,17 @@ function museumAutoFillAddr() {
             if (confirmBtn) confirmBtn.disabled = false;
             return;
         }
-        addrInput.value += MUSEUM_ADDR[i];
+        addrInput.value += currentMuseumAddr[i];
         i++;
     }, 280);
     museumTimers.push(typeInterval);
 }
 
-// 确认购买 → 地址填完后 → 第一災 血災 → 飞灰 → 回 #home
+// 确认购买 → 地址填完后 → 災難（第一災 血災 / 第二災 蛙災）→ 飞灰 → 回 #home
 function museumConfirmBuy() {
     var addrInput = document.getElementById('museumBuyAddr');
     // 地址尚未填完：红色闪烁提示并自动开始逐字填入
-    if (!addrInput || addrInput.value !== MUSEUM_ADDR) {
+    if (!addrInput || addrInput.value !== currentMuseumAddr) {
         if (addrInput) {
             addrInput.focus();
             addrInput.style.borderColor = '#b8000f';
@@ -7128,15 +8112,17 @@ function museumConfirmBuy() {
         return;
     }
     museumCloseBuy();
-    museumTriggerDisaster();
+    museumTriggerDisaster(currentMuseumProduct);
 }
 
-// 第一災 血災 效果
-function museumTriggerDisaster() {
+// 災難效果（第一災 血災 / 第二災 蛙災）
+function museumTriggerDisaster(type) {
     // 显示灾难层
     var overlay = document.getElementById('museumDisasterOverlay');
     var textEl = document.getElementById('museumDisasterText');
     if (!overlay || !textEl) return;
+    var isFrog = (type === 'frog');
+    textEl.textContent = isFrog ? '第二災 蛙災' : '第一災 血災';
     // 重置类
     textEl.classList.remove('museum-show', 'museum-ash');
     textEl.style.opacity = '';
@@ -7155,8 +8141,11 @@ function museumTriggerDisaster() {
         museumTimers.push(setTimeout(function(){
             overlay.classList.remove('show');
             textEl.classList.remove('museum-ash');
-            // 解锁图书馆《出埃及记》第一灾「血災」
-            try { sessionStorage.setItem('museum_blood_disaster_unlocked', '1'); } catch(e) {}
+            // 解锁图书馆《出埃及记》对应災難
+            try {
+                if (isFrog) sessionStorage.setItem('museum_frog_disaster_unlocked', '1');
+                else sessionStorage.setItem('museum_blood_disaster_unlocked', '1');
+            } catch(e) {}
             museumTimers.push(setTimeout(function(){
                 window.location.hash = 'home';
             }, 1000));
@@ -7230,7 +8219,12 @@ function updatePoliceDate() {
 updatePoliceDate();
 
 /* ============================================================
-   宝贝回家 · 恐怖互动（悬停单行 + 停留10秒触发全页诅咒）
+   宝贝回家 · 恐怖互动（破案前）
+   1) 单元格悬停：单个格子变恐怖内容（为什么/男/七月十五日/妈妈我好痛/刺猬特征）
+   2) 停留在"宝贝回家"板块超过 10 秒：整表全部变异 + 全页血腥化 + 文字变生僻字
+   破案后（完成两个网上报警举报后）：
+   - 单元格悬停变成金色的"谢谢你"
+   - 停留 10 秒不再改变网页全貌
    ============================================================ */
 (function() {
     var pagePolice = document.getElementById('page-police');
@@ -7271,32 +8265,14 @@ updatePoliceDate();
         rows.push({ cells: cells, data: data });
     });
 
-    function curseCell(td) { td.classList.add('police-cursed-cell'); }
-    function clearCell(td) { td.classList.remove('police-cursed-cell'); }
-
-    // 将一行替换为恐怖内容
-    function applyRowCurse(row) {
-        row.cells.name.textContent = '为什么';
-        row.cells.gender.textContent = '男';
-        row.cells.birth.textContent = row.data.missDate;
-        row.cells.miss.textContent = '七月十五日';
-        row.cells.place.textContent = '妈妈我好痛';
-        row.cells.feature.textContent = row.data.feature;
-        ['name','gender','birth','miss','place','feature'].forEach(function(k){ curseCell(row.cells[k]); });
+    // 破案状态（完成两个网上报警举报后置 1）
+    function isSolved() {
+        var solved = false;
+        try { solved = sessionStorage.getItem('police_case_solved') === '1'; } catch (e) {}
+        return solved;
     }
 
-    // 恢复一行
-    function restoreRow(row) {
-        ['name','gender','birth','miss','place','feature'].forEach(function(k){
-            row.cells[k].textContent = row.cells[k].dataset.orig;
-            clearCell(row.cells[k]);
-        });
-    }
-
-    function curseAllRows() { rows.forEach(applyRowCurse); }
-    function restoreAllRows() { rows.forEach(restoreRow); }
-
-    // 每个单元格的独立变换规则（鼠标经过哪个格子只变哪个格子）
+    // 每个单元格的恐怖变换规则
     var cellTransform = {
         name: function(row) { return '为什么'; },
         gender: function(row) { return '男'; },
@@ -7306,21 +8282,44 @@ updatePoliceDate();
         feature: function(row) { return row.data.feature; }
     };
 
-    // 单元格级悬停互动
+    function curseCell(td) { td.classList.add('police-cursed-cell'); }
+    function clearCell(td) { td.classList.remove('police-cursed-cell', 'police-thank-cell'); }
+
+    // 行级变换（用于全页诅咒模式）
+    function applyRowCurse(row) {
+        ['name','gender','birth','miss','place','feature'].forEach(function(k){
+            row.cells[k].textContent = cellTransform[k](row);
+            curseCell(row.cells[k]);
+        });
+    }
+    function restoreRow(row) {
+        ['name','gender','birth','miss','place','feature'].forEach(function(k){
+            row.cells[k].textContent = row.cells[k].dataset.orig;
+            clearCell(row.cells[k]);
+        });
+    }
+    function curseAllRows() { rows.forEach(applyRowCurse); }
+    function restoreAllRows() { rows.forEach(restoreRow); }
+
+    // 单元格级悬停互动（破案前恐怖 / 破案后谢谢你）
     rows.forEach(function(row) {
         ['name','gender','birth','miss','place','feature'].forEach(function(k){
             var td = row.cells[k];
             td.addEventListener('mouseenter', function() {
-                if (!cursedMode) {
+                if (cursedMode) return;
+                if (isSolved()) {
+                    // 破案后：该单元格文字变成金色的"谢谢你"
+                    td.textContent = '谢谢你';
+                    td.classList.add('police-thank-cell');
+                } else {
+                    // 破案前：该单元格变成恐怖内容（血红）
                     td.textContent = cellTransform[k](row);
                     curseCell(td);
                 }
             });
             td.addEventListener('mouseleave', function() {
-                if (!cursedMode) {
-                    td.textContent = td.dataset.orig;
-                    clearCell(td);
-                }
+                td.textContent = td.dataset.orig;
+                clearCell(td);
             });
         });
     });
@@ -7383,9 +8382,9 @@ updatePoliceDate();
         deathOrigMap.clear();
     }
 
-    // 鼠标停留在"宝贝回家"板块超过 10 秒 → 触发全页诅咒
+    // 鼠标停留在"宝贝回家"板块超过 10 秒 → 触发全页诅咒（破案后不再触发）
     babyHome.addEventListener('mouseenter', function() {
-        if (cursedMode) return;
+        if (cursedMode || isSolved()) return;
         clearTimeout(curseTimer);
         curseTimer = setTimeout(enterPoliceCurse, 10000);
     });
@@ -7395,7 +8394,7 @@ updatePoliceDate();
         exitPoliceCurse();
     });
 
-    // 离开页面时清理（刷新页面自然恢复，不做持久化）
+    // 离开页面时清理
     window.addEventListener('hashchange', function() {
         if (window.location.hash !== '#police') {
             clearTimeout(curseTimer);
@@ -7403,6 +8402,14 @@ updatePoliceDate();
             exitPoliceCurse();
         }
     });
+})();
+
+// 破案新闻显示（网上报警两栏均提交正确后解锁）
+(function() {
+    var solved = false;
+    try { solved = sessionStorage.getItem('police_case_solved') === '1'; } catch (e) {}
+    var el = document.getElementById('policeSolvedNews');
+    if (el && solved) el.style.display = 'flex';
 })();
 
 /* ============================================================
@@ -7626,6 +8633,467 @@ checkDailyHedgehogUnlock();
         if (tip) tip.textContent = '提示：将乱码文本粘贴到上方输入框后点击"转 换"。';
     });
 })();
+
+/* ============================================================
+   出埃及记 · 第二災「蛙災」解锁
+   ============================================================ */
+function checkPlague2Unlock() {
+    var unlocked = false;
+    try { unlocked = sessionStorage.getItem('museum_frog_disaster_unlocked') === '1'; } catch (e) {}
+    var p2 = document.getElementById('plague2Name');
+    if (p2) {
+        if (unlocked) {
+            p2.textContent = '蛙 災';
+            p2.classList.remove('locked');
+            p2.classList.add('unlocked');
+        } else {
+            p2.textContent = '？？？？';
+            p2.classList.add('locked');
+            p2.classList.remove('unlocked');
+        }
+    }
+}
+window.addEventListener('hashchange', checkPlague2Unlock);
+checkPlague2Unlock();
+
+/* ============================================================
+   新闻详情页：#news-nurse（张悦轩心理辅导）
+   正常新闻 + 血红"为什么为什么" + 停留越久乱码越多 + 白仙链接
+   破案后访问显示 404
+   ============================================================ */
+(function() {
+    var content = document.getElementById('nurseContent');
+    if (!content) return;
+    var dateEl = document.getElementById('nurseTopDate');
+    function fmtDate() {
+        var d = new Date();
+        return d.getFullYear() + '年' + (d.getMonth()+1) + '月' + d.getDate() + '日 ' +
+            ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'][d.getDay()];
+    }
+    if (dateEl) dateEl.textContent = fmtDate();
+
+    var nurseTimer = null;
+    var nurseStep = 0;
+    var garbleChars = '╋┃━╳▓░▒█◊¶§‡†¤Øø×÷¿¡@#%&';
+
+    function garbleText(text) {
+        return text.split('').map(function(ch){
+            if (ch === ' ' || ch === '，' || ch === '。' || ch === '、' || ch === '；') return ch;
+            return garbleChars[Math.floor(Math.random() * garbleChars.length)];
+        }).join('');
+    }
+
+    function renderNurse() {
+        var solved = false;
+        try { solved = sessionStorage.getItem('police_case_solved') === '1'; } catch(e) {}
+        if (solved) {
+            content.innerHTML = '<div class="tva-notfound">您访问的新闻不存在或已失效<br><br><a href="#police" style="color:#8b0000;">返回公安局首页</a></div>';
+            return;
+        }
+        content.innerHTML =
+            '<div class="tva-head">' +
+                '<div class="tva-title">归泽市第三人民医院护士张悦轩为失踪儿童家长开展心理辅导</div>' +
+                '<div class="tva-meta">归泽市公安局新闻中心 · 2026年8月14日 · 记者：刘畅</div>' +
+            '</div>' +
+            '<div class="tva-body" id="nurseBody">' +
+                '<p>近日，归泽市第三人民医院护理部组织心理援助小组，护士张悦轩主动请缨，为多名失踪儿童家长提供一对一心理辅导。她耐心倾听、悉心开导，帮助家长逐步走出阴霾。</p>' +
+                '<p>据医院护理部负责人介绍，张悦轩入职以来工作认真负责，先后参与多项公益心理援助活动，<span class="nurse-why">为什么为什么</span>深受患儿家属信任，被大家亲切地称为"知心姐姐"。</p>' +
+                '<p>警方提醒广大市民：如家中未成年人走失，请第一时间拨打 110 报警，<span class="nurse-why">为什么为什么</span>并保留好相关线索，警方将全力协助寻找。</p>' +
+                '<p>市公安局对张悦轩护士的善举表示赞赏，<span class="nurse-why">为什么为什么</span>并呼吁社会各界共同关注失踪儿童家庭的心理健康，帮助这些家庭走出困境。</p>' +
+                '<p>目前，全市已有多名失踪儿童家长在接受心理辅导后情绪明显好转。<span class="nurse-why">为什么为什么</span>公安机关将继续加强与医疗机构的协作，为市民提供更全面的帮助。</p>' +
+                '<div style="margin-top:16px;padding-top:12px;border-top:1px dashed #999;font-size:13px;">相关链接：<a href="#hospital" style="color:#1a3a5c;">归泽市第三人民医院</a></div>' +
+                '<a href="#bai-xian" class="nurse-baixian-link" id="nurseBaixianLink" style="display:none;">◈ 相关线索请访问 →</a>' +
+            '</div>';
+        if (nurseTimer) clearInterval(nurseTimer);
+        nurseStep = 0;
+        nurseTimer = setInterval(function() {
+            nurseStep++;
+            var body = document.getElementById('nurseBody');
+            if (!body) return;
+            var ps = body.querySelectorAll('p');
+            var toCorrupt = Math.min(nurseStep + 1, ps.length);
+            for (var i = 0; i < toCorrupt; i++) {
+                var p = ps[i];
+                if (p.getAttribute('data-corrupted')) continue;
+                p.setAttribute('data-corrupted', '1');
+                p.innerHTML = '<span class="nurse-garble">' + garbleText(p.textContent) + '</span>';
+            }
+            if (nurseStep >= 3) {
+                var link = document.getElementById('nurseBaixianLink');
+                if (link) link.style.display = 'inline-block';
+            }
+            if (nurseStep >= ps.length) {
+                clearInterval(nurseTimer);
+                nurseTimer = null;
+            }
+        }, 1500);
+    }
+
+    renderNurse();
+    window.addEventListener('hashchange', function() {
+        if (window.location.hash === '#news-nurse') renderNurse();
+        else if (nurseTimer) { clearInterval(nurseTimer); nurseTimer = null; }
+    });
+})();
+
+/* ============================================================
+   白仙祭祀网 · 登录 / 找回密码 / 祭祀记录
+   ============================================================ */
+(function() {
+    var bxUsers = {
+        '许劲': {
+            role: '庙祝',
+            questions: [
+                { q: '最喜欢的车', a: '劳斯莱斯' },
+                { q: '最喜欢的文物', a: '睡虎地秦简' },
+                { q: '小学班主任的名字', a: '李荣芝' }
+            ]
+        },
+        '张悦轩': {
+            role: '联络人',
+            questions: [
+                { q: '最喜欢的口红', a: 'Dior' },
+                { q: '最喜欢的食物', a: '牛排' },
+                { q: '第一次赚大钱', a: '小孩' }
+            ]
+        }
+    };
+
+    var loginMask = document.getElementById('bxLoginMask');
+    var forgotMask = document.getElementById('bxForgotMask');
+    var loginBtn = document.getElementById('bxLoginBtn');
+    if (!loginMask || !forgotMask || !loginBtn) return;
+
+    function openMask(mask) { mask.classList.add('show'); }
+    function closeMask(mask) { mask.classList.remove('show'); }
+
+    loginBtn.addEventListener('click', function() {
+        document.getElementById('bxLoginMsg').textContent = '';
+        openMask(loginMask);
+    });
+    document.getElementById('bxLoginClose').addEventListener('click', function() { closeMask(loginMask); });
+    document.getElementById('bxForgotClose').addEventListener('click', function() { closeMask(forgotMask); });
+    document.getElementById('bxForgotLink').addEventListener('click', function() {
+        closeMask(loginMask);
+        document.getElementById('bxForgotMsg').textContent = '';
+        document.getElementById('bxForgotName').value = '';
+        document.getElementById('bxForgotAnswer').value = '';
+        document.getElementById('bxForgotQ').innerHTML = '<option value="">请先输入真名</option>';
+        openMask(forgotMask);
+    });
+    loginMask.addEventListener('click', function(e){ if (e.target === loginMask) closeMask(loginMask); });
+    forgotMask.addEventListener('click', function(e){ if (e.target === forgotMask) closeMask(forgotMask); });
+
+    // 登录：真名 + 密码（密码不校验，引导使用密保找回）
+    document.getElementById('bxLoginSubmit').addEventListener('click', function() {
+        var name = document.getElementById('bxLoginName').value.trim();
+        var msg = document.getElementById('bxLoginMsg');
+        if (!name || !document.getElementById('bxLoginPass').value) {
+            msg.textContent = '请输入用户真名与密码';
+            return;
+        }
+        if (!bxUsers[name]) {
+            msg.textContent = '用户不存在';
+            return;
+        }
+        msg.textContent = '密码错误，请使用"找回密码"功能通过密保问题重置';
+        msg.classList.remove('ok');
+    });
+
+    // 找回密码：输入真名后动态加载该用户的三个密保问题
+    var forgotNameInput = document.getElementById('bxForgotName');
+    var forgotQ = document.getElementById('bxForgotQ');
+    function loadQuestions() {
+        var name = forgotNameInput.value.trim();
+        forgotQ.innerHTML = '';
+        var user = bxUsers[name];
+        if (!user) {
+            forgotQ.innerHTML = '<option value="">未找到该用户</option>';
+            return;
+        }
+        user.questions.forEach(function(item, idx) {
+            var opt = document.createElement('option');
+            opt.value = String(idx);
+            opt.textContent = item.q;
+            forgotQ.appendChild(opt);
+        });
+    }
+    forgotNameInput.addEventListener('input', loadQuestions);
+
+    document.getElementById('bxForgotSubmit').addEventListener('click', function() {
+        var name = forgotNameInput.value.trim();
+        var user = bxUsers[name];
+        var msg = document.getElementById('bxForgotMsg');
+        if (!user) {
+            msg.textContent = '未找到该用户';
+            return;
+        }
+        var qIdx = parseInt(forgotQ.value, 10);
+        var answer = document.getElementById('bxForgotAnswer').value.trim();
+        if (isNaN(qIdx) || !user.questions[qIdx]) {
+            msg.textContent = '请选择密保问题';
+            return;
+        }
+        if (answer !== user.questions[qIdx].a) {
+            msg.textContent = '密保答案错误';
+            return;
+        }
+        // 答对任一密保问题 → 进入祭祀记录
+        msg.textContent = '验证通过';
+        msg.classList.add('ok');
+        closeMask(forgotMask);
+        showBxRecords(name);
+    });
+
+    // 显示祭祀记录
+    function showBxRecords(name) {
+        var user = bxUsers[name];
+        document.getElementById('bxMain').classList.add('hide');
+        var recs = document.getElementById('bxRecords');
+        recs.classList.add('show');
+        document.getElementById('bxRecTitle').textContent = name + ' · 祭祀记录';
+        document.getElementById('bxRecRole').innerHTML = '<span class="bx-role">身份：' + user.role + '</span>';
+        var list = document.getElementById('bxRecList');
+        var html = '';
+        if (name === '许劲') {
+            html =
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2009-06-14</span><span class="bx-rec-name">林小雨</span>　女 · 2岁 · 于墨水湖公园东门附近掳走，完成献祭</div>' +
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2009-08-02</span><span class="bx-rec-name">王梓涵</span>　女 · 3岁 · 于归泽老街集市掳走，完成献祭</div>' +
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2009-10-19</span><span class="bx-rec-name">陈语嫣</span>　女 · 1岁 · 于市第二幼儿园放学途中掳走，完成献祭</div>' +
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2010-03-08</span><span class="bx-rec-name">李梦琪</span>　女 · 2岁 · 于归泽新区公交站附近掳走，完成献祭</div>' +
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2010-05-22</span><span class="bx-rec-name">赵若曦</span>　女 · 1岁 · 于市第三人民医院门口掳走，完成献祭</div>' +
+                '<div class="bx-rec-item"><span class="bx-rec-date">2010-08-xx</span><span class="bx-rec-name">？？？</span>　待献祭 · 已由联络人完成交接</div>';
+        } else {
+            html =
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2009-06-14</span>　经手联络：<span class="bx-rec-name">林小雨</span>　移交庙祝完成献祭</div>' +
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2009-08-02</span>　经手联络：<span class="bx-rec-name">王梓涵</span>　移交庙祝完成献祭</div>' +
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2009-10-19</span>　经手联络：<span class="bx-rec-name">陈语嫣</span>　移交庙祝完成献祭</div>' +
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2010-03-08</span>　经手联络：<span class="bx-rec-name">李梦琪</span>　移交庙祝完成献祭</div>' +
+                '<div class="bx-rec-item done"><span class="bx-rec-date">2010-05-22</span>　经手联络：<span class="bx-rec-name">赵若曦</span>　移交庙祝完成献祭</div>' +
+                '<div class="bx-rec-item"><span class="bx-rec-date">2010-08-xx</span>　待献祭 · 新目标已确认，等待移交</div>';
+        }
+        list.innerHTML = html;
+    }
+})();
+
+/* ============================================================
+   归泽市第三人民医院 · 人才队伍搜索
+   ============================================================ */
+(function() {
+    var input = document.getElementById('hopSearchInput');
+    var btn = document.getElementById('hopSearchBtn');
+    var result = document.getElementById('hopResult');
+    if (!input || !btn || !result) return;
+    function doSearch() {
+        var val = input.value.trim();
+        if (!val) return;
+        if (val.indexOf('张悦轩') >= 0 || val.indexOf('16978956325') >= 0) {
+            result.innerHTML =
+                '<div class="hop-staff-card">' +
+                    '<div class="hop-name">张悦轩</div>' +
+                    '<div class="hop-meta">科室：护理部 · 职称：主管护师<br>简介：归泽市第三人民医院护理部主管护师，长期从事临床护理与患者心理援助工作，参与多项公益心理辅导活动。</div>' +
+                    '<div class="hop-meta">联系方式：16978956325<br>微博号：<b>zhangyuexuan19</b> <a href="#weibo-user" class="hop-link">查看微博主页 →</a></div>' +
+                '</div>';
+        } else {
+            result.innerHTML = '<div class="hop-empty">未找到相关人才，请确认姓名或联系方式是否正确。</div>';
+        }
+        result.style.display = 'block';
+    }
+    btn.addEventListener('click', doSearch);
+    input.addEventListener('keydown', function(e){ if (e.key === 'Enter') doSearch(); });
+})();
+
+/* ============================================================
+   微博系列：#weibo 政务 / #weibo-feed 首页 / #weibo-user 张悦轩
+   ============================================================ */
+(function() {
+    function wbCard(name, uid, avatar, time, content, img) {
+        var imgHtml = img ? '<div style="height:100px;background:linear-gradient(135deg,#f5f5f0 0%,#ddd 100%);border:1px solid #e5e5e5;margin-top:8px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:30px;color:#999;">' + img + '</div>' : '';
+        return '<div class="wb-card">' +
+            '<div class="wb-head">' +
+                '<div class="wb-avatar">' + avatar + '</div>' +
+                '<div><div class="wb-uname">' + name + '</div><div class="wb-uid">' + uid + '</div></div>' +
+                '<div class="wb-time">' + time + '</div>' +
+            '</div>' +
+            '<div class="wb-content">' + content + imgHtml + '</div>' +
+            '<div class="wb-actions">转发 0 · 评论 0 · 赞 0</div>' +
+        '</div>';
+    }
+
+    // 政务微博（#weibo）
+    var govList = document.getElementById('wbFeedList');
+    if (govList) {
+        var govPosts = [
+            { time: '08-16 09:00', content: '【政务公开】我市上半年GDP同比增长6.2%，经济运行稳中向好。' },
+            { time: '08-15 18:30', content: '【政策解读】《归泽市优化营商环境条例》全文公布，欢迎广大市民和企业查阅。' },
+            { time: '08-14 11:20', content: '【民生服务】我市新增三处社区养老服务驿站，进一步织密养老服务网络。' },
+            { time: '08-13 15:40', content: '【城市治理】市城管局开展夏季市容环境专项整治行动，营造整洁有序的城市环境。' },
+            { time: '08-12 10:05', content: '【天气提醒】本周持续高温，请市民注意防暑降温，及时补充水分。' }
+        ];
+        govList.innerHTML = govPosts.map(function(p){
+            return wbCard('归泽发布', '@guizefabu', '🏛', p.time, p.content);
+        }).join('');
+    }
+
+    // 微博首页（#weibo-feed）
+    var feedContent = document.getElementById('wbFeedContent');
+    if (feedContent) {
+        var starPosts = [
+            { name: '周星星', uid: '@zhouxingxing', avatar: '⭐', time: '今天 12:30', content: '今天在归泽拍戏，剧组盒饭居然意外地好吃！', img: '🍱' },
+            { name: '王小鹿', uid: '@wangxiaolu', avatar: '🦌', time: '今天 11:02', content: '早起打卡！元气满满的一天，去健身房啦～' },
+            { name: '李歌', uid: '@lige', avatar: '🎤', time: '今天 09:45', content: '新歌《荷塘月色》MV 花絮放出！大家多多支持！', img: '🎬' },
+            { name: '赵小满', uid: '@zhaoxiaoman', avatar: '🐱', time: '昨天 22:10', content: '深夜撸猫，我家主子终于肯让我摸了，感动！', img: '🐈' },
+            { name: '孙大壮', uid: '@sundazhuang', avatar: '🏋', time: '昨天 19:33', content: '加练一组卧推，夏天到了，身材管理不能停！' },
+            { name: '钱多多', uid: '@qianduoduo', avatar: '💎', time: '昨天 14:26', content: '出差回来，给粉丝们带了伴手礼，评论区抽三位送出～' }
+        ];
+        feedContent.innerHTML = starPosts.map(function(p){
+            return wbCard(p.name, p.uid, p.avatar, p.time, p.content, p.img);
+        }).join('');
+    }
+
+    // 张悦轩微博主页（#weibo-user）
+    var userContent = document.getElementById('wbUserContent');
+    if (userContent) {
+        var userPosts = [
+            { time: '08-10 19:20', content: '今晚和许老师一起吃了顿好的，聊了很多工作上的事。许老师真的是个很好的人，教会了我很多。', img: '🍽' },
+            { time: '08-05 15:10', content: '种草了很久的 Dior 终于到手啦！颜色绝美，姐妹们冲！', img: '💄' },
+            { time: '07-28 11:40', content: '提车了！努力了这么久，终于有了属于自己的一辆车，开心！', img: '🚗' },
+            { time: '07-15 09:00', content: '今天又是元气满满的一天，医院的工作虽然辛苦，但能帮助到大家就很值得。' }
+        ];
+        userContent.innerHTML =
+            '<div class="wb-bio">' +
+                '<div class="wb-bio-name">张悦轩</div>' +
+                '<div class="wb-bio-desc">@zhangyuexuan19 · 归泽市第三人民医院护士 · 热爱生活</div>' +
+            '</div>' +
+            userPosts.map(function(p){
+                return wbCard('张悦轩', '@zhangyuexuan19', '👩‍⚕️', p.time, p.content, p.img);
+            }).join('');
+    }
+
+    // 搜索：zhangyuexuan19 → 张悦轩主页
+    function bindSearch(inputId, btnId) {
+        var input = document.getElementById(inputId);
+        var btn = document.getElementById(btnId);
+        if (!input || !btn) return;
+        function go() {
+            var val = input.value.trim();
+            if (!val) return;
+            if (val.indexOf('zhangyuexuan19') >= 0 || val.indexOf('张悦轩') >= 0) {
+                window.location.hash = 'weibo-user';
+            } else if (val) {
+                window.location.hash = 'weibo-feed';
+            }
+        }
+        btn.addEventListener('click', go);
+        input.addEventListener('keydown', function(e){ if (e.key === 'Enter') go(); });
+    }
+    bindSearch('wbSearchInput', 'wbSearchBtn');
+    bindSearch('wbFeedSearchInput', 'wbFeedSearchBtn');
+    bindSearch('wbUserSearchInput', 'wbUserSearchBtn');
+})();
+
+/* ============================================================
+   网上报警：#police-report
+   拐卖妇女儿童 / 邪教活动 两栏联动判定
+   ============================================================ */
+(function() {
+    var types = document.getElementById('prTypes');
+    var form = document.getElementById('prForm');
+    var formTitle = document.getElementById('prFormTitle');
+    var formMsg = document.getElementById('prFormMsg');
+    if (!types || !form) return;
+
+    var currentType = '';
+    var traffickingSubmitted = false, traffickingCorrect = false;
+    var cultSubmitted = false, cultCorrect = false;
+    var typeLabels = { traffic: '拐卖妇女儿童', cult: '邪教活动', theft: '盗窃', fraud: '电信诈骗', traffic2: '交通违法', other: '其他' };
+
+    types.querySelectorAll('.pr-type').forEach(function(td) {
+        td.addEventListener('click', function() {
+            currentType = td.getAttribute('data-type');
+            formTitle.textContent = typeLabels[currentType] || '举报';
+            document.getElementById('prObjName').value = '';
+            document.getElementById('prObjType').value = '';
+            document.getElementById('prObjOrg').value = '';
+            document.getElementById('prObjDesc').value = '';
+            formMsg.textContent = '';
+            form.classList.add('show');
+        });
+    });
+
+    document.getElementById('prFormClose').addEventListener('click', function() { form.classList.remove('show'); });
+
+    function checkFinal() {
+        if (!traffickingSubmitted || !cultSubmitted) return;
+        var bothCorrect = traffickingCorrect && cultCorrect;
+        // 重置，避免重复判定
+        traffickingSubmitted = false; cultSubmitted = false;
+        if (bothCorrect) {
+            try { sessionStorage.setItem('police_case_solved', '1'); } catch(e) {}
+            window.location.hash = 'police';
+        } else {
+            alert('经过公安机关核实，暂未发现情况，感谢您的信息');
+        }
+    }
+
+    document.getElementById('prSubmit').addEventListener('click', function() {
+        var name = document.getElementById('prObjName').value.trim();
+        var type = document.getElementById('prObjType').value;
+        var org = document.getElementById('prObjOrg').value.trim();
+        if (!name || !type || !org) {
+            formMsg.textContent = '请完整填写举报对象姓名、身份与单位全称';
+            return;
+        }
+        if (currentType === 'traffic') {
+            traffickingSubmitted = true;
+            // 张悦轩：身份信息正确 + 简要情况含拐卖/贩卖/人口等字词 → 举报成功
+            var descTraffic = document.getElementById('prObjDesc').value.trim();
+            var descHit = /拐卖|贩卖|人口/.test(descTraffic);
+            traffickingCorrect = (name === '张悦轩' && type === '事业单位' && org === '归泽市第三人民医院' && descHit);
+            var tMsg = traffickingCorrect ? '成功接到市民报警，警方将迅速核实信息' : '感谢您提供的线索，我们会后续处理';
+            formMsg.textContent = tMsg;
+            alert(tMsg);
+        } else if (currentType === 'cult') {
+            cultSubmitted = true;
+            // 许劲：身份信息正确 + 简要情况含"庙祝" → 举报成功
+            var descCult = document.getElementById('prObjDesc').value.trim();
+            cultCorrect = (name === '许劲' && type === '事业单位' && org === '归泽市博物馆' && descCult.indexOf('庙祝') >= 0);
+            // 邪教栏：填写正确和错误的提示一致
+            var cMsg = '感谢您提供的线索，我们会后续处理';
+            formMsg.textContent = cMsg;
+            alert(cMsg);
+        } else {
+            var oMsg = '感谢您提供的线索，我们会后续处理';
+            formMsg.textContent = oMsg;
+            alert(oMsg);
+            return;
+        }
+        checkFinal();
+    });
+})();
+
+/* ============================================================
+   破案新闻显示（hashchange 时刷新）· 破案后置顶到警务要闻第一位
+   ============================================================ */
+(function() {
+    function checkSolved() {
+        var solved = false;
+        try { solved = sessionStorage.getItem('police_case_solved') === '1'; } catch(e) {}
+        var el = document.getElementById('policeSolvedNews');
+        if (!el) return;
+        el.style.display = solved ? 'flex' : 'none';
+        if (solved) {
+            // 置顶：移到警务要闻列表第一位
+            var list = el.parentNode;
+            if (list && list.firstChild && list.firstChild !== el) {
+                list.insertBefore(el, list.firstChild);
+            }
+        }
+    }
+    window.addEventListener('hashchange', checkSolved);
+    checkSolved();
+})();
+
 </script>
 
 </body>
